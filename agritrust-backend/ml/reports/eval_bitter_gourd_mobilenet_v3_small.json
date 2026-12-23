@@ -1,0 +1,59 @@
+{
+  "crop": "Bitter Gourd",
+  "architecture": "mobilenet_v3_small",
+  "model_version": "1.0.0",
+  "checkpoint": "D:/agritrust_ml_store/models\\bitter_gourd_mobilenet_v3_small_2class.pth",
+  "classes": [
+    "Fresh",
+    "Spoiled"
+  ],
+  "num_classes": 2,
+  "input_size": 224,
+  "train_samples": 308,
+  "val_samples": 66,
+  "test_samples": 66,
+  "training_seconds": 126.55,
+  "epochs_run": 4,
+  "test_accuracy": 1.0,
+  "macro_precision": 1.0,
+  "macro_recall": 1.0,
+  "macro_f1": 1.0,
+  "weighted_f1": 1.0,
+  "confusion_matrix": [
+    [
+      33,
+      0
+    ],
+    [
+      0,
+      33
+    ]
+  ],
+  "classification_report": "              precision    recall  f1-score   support\n\n       Fresh     1.0000    1.0000    1.0000        33\n     Spoiled     1.0000    1.0000    1.0000        33\n\n    accuracy                         1.0000        66\n   macro avg     1.0000    1.0000    1.0000        66\nweighted avg     1.0000    1.0000    1.0000        66\n",
+  "history": {
+    "train_loss": [
+      0.1793,
+      0.048,
+      0.0948,
+      0.0012
+    ],
+    "train_acc": [
+      0.9481,
+      0.987,
+      0.9708,
+      1.0
+    ],
+    "val_loss": [
+      1.556,
+      0.0007,
+      0.0,
+      0.0
+    ],
+    "val_acc": [
+      0.6364,
+      1.0,
+      1.0,
+      1.0
+    ]
+  }
+}

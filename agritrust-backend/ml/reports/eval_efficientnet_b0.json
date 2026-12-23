@@ -1,0 +1,57 @@
+{
+  "architecture": "efficientnet_b0",
+  "model_version": "2.0.0",
+  "checkpoint": "C:\\Users\\Lenovo\\Downloads\\major 11\\agritrust-backend\\ml\\models\\tomato_efficientnet_b0_3class.pth",
+  "training_seconds": 2069.2,
+  "epochs_run": 3,
+  "test_accuracy": 0.8345,
+  "macro_precision": 0.8051,
+  "macro_recall": 0.7859,
+  "macro_f1": 0.7941,
+  "weighted_f1": 0.8346,
+  "confusion_matrix": [
+    [
+      683,
+      54,
+      6
+    ],
+    [
+      68,
+      212,
+      24
+    ],
+    [
+      5,
+      54,
+      169
+    ]
+  ],
+  "classification_report": "              precision    recall  f1-score   support\n\n       Fresh     0.9034    0.9192    0.9113       743\n    Moderate     0.6625    0.6974    0.6795       304\n     Spoiled     0.8492    0.7412    0.7916       228\n\n    accuracy                         0.8345      1275\n   macro avg     0.8051    0.7859    0.7941      1275\nweighted avg     0.8363    0.8345    0.8346      1275\n",
+  "history": {
+    "train_loss": [
+      0.7897979687678398,
+      0.6710877820925798,
+      0.6327484881613119
+    ],
+    "train_acc": [
+      0.6531608494020015,
+      0.7217476202099097,
+      0.754698559921894
+    ],
+    "val_loss": [
+      0.6058599966328319,
+      0.5325029408350224,
+      0.5178098045616615
+    ],
+    "val_acc": [
+      0.7921951219512195,
+      0.8165853658536585,
+      0.8273170731707317
+    ],
+    "val_macro_f1": [
+      0.7397793470151811,
+      0.7731434284643058,
+      0.80090748302484
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "crop": "Beans",
+  "architecture": "efficientnet_b0",
+  "model_version": "1.0.0",
+  "checkpoint": "D:/agritrust_ml_store/models\\beans_efficientnet_b0_2class.pth",
+  "classes": [
+    "Fresh",
+    "Spoiled"
+  ],
+  "num_classes": 2,
+  "input_size": 224,
+  "train_samples": 308,
+  "val_samples": 66,
+  "test_samples": 66,
+  "training_seconds": 645.85,
+  "epochs_run": 4,
+  "test_accuracy": 0.9848,
+  "macro_precision": 0.9853,
+  "macro_recall": 0.9848,
+  "macro_f1": 0.9848,
+  "weighted_f1": 0.9848,
+  "confusion_matrix": [
+    [
+      32,
+      1
+    ],
+    [
+      0,
+      33
+    ]
+  ],
+  "classification_report": "              precision    recall  f1-score   support\n\n       Fresh     1.0000    0.9697    0.9846        33\n     Spoiled     0.9706    1.0000    0.9851        33\n\n    accuracy                         0.9848        66\n   macro avg     0.9853    0.9848    0.9848        66\nweighted avg     0.9853    0.9848    0.9848        66\n",
+  "history": {
+    "train_loss": [
+      0.2786,
+      0.1471,
+      0.1635,
+      0.1631
+    ],
+    "train_acc": [
+      0.8961,
+      0.961,
+      0.9383,
+      0.9643
+    ],
+    "val_loss": [
+      0.2068,
+      0.1957,
+      0.2965,
+      0.0564
+    ],
+    "val_acc": [
+      0.9394,
+      0.9091,
+      0.9091,
+      0.9848
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "crop": "Snake Gourd",
+  "architecture": "mobilenet_v3_small",
+  "model_version": "1.0.0",
+  "checkpoint": "D:/agritrust_ml_store/models\\snake_gourd_mobilenet_v3_small_2class.pth",
+  "classes": [
+    "Fresh",
+    "Spoiled"
+  ],
+  "num_classes": 2,
+  "input_size": 224,
+  "train_samples": 294,
+  "val_samples": 63,
+  "test_samples": 63,
+  "training_seconds": 114.67,
+  "epochs_run": 4,
+  "test_accuracy": 0.9841,
+  "macro_precision": 0.9839,
+  "macro_recall": 0.9848,
+  "macro_f1": 0.9841,
+  "weighted_f1": 0.9841,
+  "confusion_matrix": [
+    [
+      30,
+      0
+    ],
+    [
+      1,
+      32
+    ]
+  ],
+  "classification_report": "              precision    recall  f1-score   support\n\n       Fresh     0.9677    1.0000    0.9836        30\n     Spoiled     1.0000    0.9697    0.9846        33\n\n    accuracy                         0.9841        63\n   macro avg     0.9839    0.9848    0.9841        63\nweighted avg     0.9846    0.9841    0.9841        63\n",
+  "history": {
+    "train_loss": [
+      0.1926,
+      0.0531,
+      0.066,
+      0.0601
+    ],
+    "train_acc": [
+      0.9252,
+      0.9728,
+      0.9796,
+      0.983
+    ],
+    "val_loss": [
+      0.1114,
+      0.0808,
+      0.0301,
+      0.0109
+    ],
+    "val_acc": [
+      0.9365,
+      0.9841,
+      0.9841,
+      1.0
+    ]
+  }
+}

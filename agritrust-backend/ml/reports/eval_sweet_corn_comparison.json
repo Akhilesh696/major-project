@@ -1,0 +1,26 @@
+{
+  "crop": "Sweet Corn",
+  "bestModel": "mobilenet_v3_small",
+  "bestAccuracy": 0.9697,
+  "bestMacroF1": 0.9697,
+  "models": [
+    {
+      "architecture": "mobilenet_v3_small",
+      "test_accuracy": 0.9697,
+      "macro_precision": 0.9714,
+      "macro_recall": 0.9697,
+      "macro_f1": 0.9697,
+      "weighted_f1": 0.9697,
+      "checkpoint": "D:/agritrust_ml_store/models\\sweet_corn_mobilenet_v3_small_2class.pth"
+    },
+    {
+      "architecture": "efficientnet_b0",
+      "test_accuracy": 0.9697,
+      "macro_precision": 0.9714,
+      "macro_recall": 0.9697,
+      "macro_f1": 0.9697,
+      "weighted_f1": 0.9697,
+      "checkpoint": "D:/agritrust_ml_store/models\\sweet_corn_efficientnet_b0_2class.pth"
+    }
+  ]
+}

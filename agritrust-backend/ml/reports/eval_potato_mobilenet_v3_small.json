@@ -1,0 +1,55 @@
+{
+  "crop": "Potato",
+  "architecture": "mobilenet_v3_small",
+  "model_version": "1.0.0",
+  "checkpoint": "C:\\Users\\Lenovo\\Downloads\\major 11\\agritrust-backend\\ml\\models\\potato_mobilenet_v3_small_2class.pth",
+  "classes": [
+    "Fresh",
+    "Spoiled"
+  ],
+  "num_classes": 2,
+  "input_size": 224,
+  "train_samples": 448,
+  "val_samples": 95,
+  "test_samples": 97,
+  "training_seconds": 177.05,
+  "epochs_run": 3,
+  "test_accuracy": 0.7835,
+  "macro_precision": 0.7906,
+  "macro_recall": 0.7962,
+  "macro_f1": 0.7831,
+  "weighted_f1": 0.7845,
+  "confusion_matrix": [
+    [
+      36,
+      5
+    ],
+    [
+      16,
+      40
+    ]
+  ],
+  "classification_report": "              precision    recall  f1-score   support\n\n       Fresh     0.6923    0.8780    0.7742        41\n     Spoiled     0.8889    0.7143    0.7921        56\n\n    accuracy                         0.7835        97\n   macro avg     0.7906    0.7962    0.7831        97\nweighted avg     0.8058    0.7835    0.7845        97\n",
+  "history": {
+    "train_loss": [
+      0.4778,
+      0.2206,
+      0.1332
+    ],
+    "train_acc": [
+      0.7701,
+      0.9174,
+      0.9509
+    ],
+    "val_loss": [
+      0.2559,
+      0.3756,
+      0.3201
+    ],
+    "val_acc": [
+      0.9053,
+      0.8947,
+      0.9053
+    ]
+  }
+}

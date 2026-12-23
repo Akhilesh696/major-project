@@ -1,0 +1,130 @@
+.page { max-width: 760px; margin: 0 auto; animation: fadeIn 0.3s ease-out; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+.pageHead { margin-bottom: 2rem; }
+.title { font-size: 1.5rem; font-weight: 700; color: var(--gray-900); }
+.subtitle { font-size: 0.9rem; color: var(--gray-500); margin-top: 0.25rem; }
+
+/* Stepper */
+.stepper { display: flex; align-items: center; margin-bottom: 2rem; }
+.stepItem { display: flex; align-items: center; flex: 1; }
+.stepCircle {
+  width: 32px; height: 32px; border-radius: 50%;
+  background: var(--gray-200); color: var(--gray-500);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 0.8rem; font-weight: 700; flex-shrink: 0; transition: all 0.2s;
+}
+.active { background: var(--primary); color: #fff; }
+.done { background: var(--success); color: #fff; }
+.stepLabel { font-size: 0.75rem; font-weight: 500; color: var(--gray-400); margin-left: 0.5rem; white-space: nowrap; }
+.activeLabel { color: var(--primary); font-weight: 600; }
+.stepLine { flex: 1; height: 2px; background: var(--gray-200); margin: 0 0.5rem; }
+.doneLine { background: var(--success); }
+
+/* Card */
+.card {
+  background: var(--white); border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md); border: 1px solid var(--gray-100); padding: 2rem;
+}
+.errorBox {
+  display: flex; align-items: center; gap: 0.5rem;
+  background: var(--danger-light); color: var(--danger);
+  padding: 0.75rem 1rem; border-radius: var(--radius);
+  font-size: 0.875rem; margin-bottom: 1.25rem;
+}
+
+/* Step 0 */
+.formGrid { display: flex; flex-direction: column; gap: 1.25rem; }
+.row { display: grid; grid-template-columns: 2fr 1fr; gap: 1rem; }
+
+/* Step 1 */
+.uploadSection { display: flex; flex-direction: column; gap: 1.5rem; }
+.dropzone {
+  border: 2px dashed var(--gray-300); border-radius: var(--radius-lg);
+  min-height: 220px; display: flex; align-items: center; justify-content: center;
+  cursor: pointer; transition: border-color 0.2s, background 0.2s;
+  background: var(--gray-50); position: relative; overflow: hidden;
+}
+.dropzone:hover { border-color: var(--primary); background: var(--primary-50); }
+.hasImage { border-style: solid; border-color: var(--primary); cursor: default; }
+.dropContent { text-align: center; padding: 2rem; pointer-events: none; }
+.dropIcon { color: var(--gray-300); margin: 0 auto 1rem; }
+.dropTitle { font-size: 1rem; font-weight: 600; color: var(--gray-600); margin-bottom: 0.25rem; }
+.dropHint { font-size: 0.8rem; color: var(--gray-400); }
+.previewWrap { width: 100%; position: relative; }
+.previewImg { width: 100%; height: 220px; object-fit: cover; display: block; }
+.removeImg {
+  position: absolute; top: 0.5rem; right: 0.5rem;
+  background: rgba(0,0,0,0.65); color: #fff; border: none;
+  border-radius: 50%; width: 28px; height: 28px;
+  display: flex; align-items: center; justify-content: center;
+  cursor: pointer; transition: background 0.2s;
+}
+.removeImg:hover { background: rgba(0,0,0,0.85); }
+
+/* Summary */
+.summaryBox {
+  background: var(--gray-50); border-radius: var(--radius);
+  border: 1px solid var(--gray-200); padding: 1.25rem;
+}
+.summaryTitle { font-size: 0.875rem; font-weight: 700; color: var(--gray-700); margin-bottom: 0.875rem; }
+.summaryGrid { display: grid; grid-template-columns: 120px 1fr; gap: 0.5rem 1rem; font-size: 0.875rem; }
+.summaryLabel { color: var(--gray-500); font-weight: 500; }
+.imageOk { display: flex; align-items: center; gap: 0.375rem; color: var(--success); font-weight: 500; }
+.imageNone { color: var(--gray-400); font-style: italic; }
+
+.btnRow { display: flex; gap: 1rem; justify-content: flex-end; }
+
+/* Info note */
+.infoNote {
+  margin-top: 1.25rem; padding: 0.875rem 1.25rem;
+  background: var(--primary-50); border-radius: var(--radius);
+  border: 1px solid var(--primary-light);
+  font-size: 0.8rem; color: var(--gray-600); line-height: 1.6;
+}
+
+/* Step 2: Result Card */
+.resultSection { display: flex; flex-direction: column; gap: 1.5rem; text-align: center; }
+.successIcon { color: var(--success); margin: 0 auto; }
+.resultTitle { font-size: 1.25rem; font-weight: 700; color: var(--gray-900); }
+.resultBatchId { font-family: monospace; font-size: 0.9rem; color: var(--gray-500); margin-top: -0.5rem; }
+.mlResultCard {
+  background: var(--gray-50); border: 1px solid var(--gray-200);
+  border-radius: var(--radius-lg); padding: 1.5rem;
+  display: flex; flex-direction: column; gap: 1rem; text-align: left;
+}
+.mlResultHeader {
+  display: flex; align-items: center; justify-content: space-between;
+  border-bottom: 1px solid var(--gray-200); padding-bottom: 0.75rem;
+}
+.mlResultTitle { font-size: 0.95rem; font-weight: 700; color: var(--gray-800); }
+.mlGrid {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem;
+}
+.mlMetric {
+  background: var(--white); border: 1px solid var(--gray-100);
+  border-radius: var(--radius); padding: 1rem; display: flex;
+  flex-direction: column; gap: 0.35rem;
+}
+.metricLabel { font-size: 0.75rem; font-weight: 600; color: var(--gray-500); text-transform: uppercase; }
+.metricValue { font-size: 1.25rem; font-weight: 800; color: var(--gray-900); }
+.gradeValA { color: var(--success); }
+.gradeValB { color: #b45309; }
+.gradeValC { color: var(--danger); }
+.priceVal { color: var(--primary); }
+.priceDisclaimer {
+  font-size: 0.75rem; color: var(--gray-500); font-style: italic; line-height: 1.4;
+  background: var(--primary-50); padding: 0.5rem 0.75rem; border-radius: var(--radius);
+  border-left: 3px solid var(--primary);
+}
+.unavailableNotice {
+  display: flex; align-items: center; gap: 0.5rem; justify-content: center;
+  background: var(--gray-100); color: var(--gray-600);
+  padding: 1rem; border-radius: var(--radius); font-size: 0.875rem;
+}
+
+@media (max-width: 640px) {
+  .row { grid-template-columns: 1fr; }
+  .stepper .stepLabel { display: none; }
+  .summaryGrid { grid-template-columns: 100px 1fr; }
+  .mlGrid { grid-template-columns: 1fr; }
+}

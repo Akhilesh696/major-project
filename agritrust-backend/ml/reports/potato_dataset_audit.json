@@ -1,0 +1,34 @@
+{
+  "crop": "Potato",
+  "source": "HuggingFace: jojogo9/freshness_of_fruits_and_veges_256 (FreshPotato & RottenPotato)",
+  "sourceUrl": "https://huggingface.co/datasets/jojogo9/freshness_of_fruits_and_veges_256",
+  "datasetVersion": "1.0.0",
+  "classes": [
+    "fresh",
+    "spoiled"
+  ],
+  "totalExtracted": 640,
+  "uniqueValidImages": 640,
+  "duplicatesRemoved": 0,
+  "corruptedRemoved": 0,
+  "lowResRemoved": 0,
+  "classDistribution": {
+    "fresh": 270,
+    "spoiled": 370
+  },
+  "splitCounts": {
+    "train": {
+      "fresh": 189,
+      "spoiled": 259
+    },
+    "validation": {
+      "fresh": 40,
+      "spoiled": 55
+    },
+    "test": {
+      "fresh": 41,
+      "spoiled": 56
+    }
+  },
+  "preparedAt": "2026-12-22T16:09:13.268337+00:00"
+}

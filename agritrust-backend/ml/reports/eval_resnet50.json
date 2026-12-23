@@ -1,0 +1,57 @@
+{
+  "architecture": "resnet50",
+  "model_version": "2.0.0",
+  "checkpoint": "C:\\Users\\Lenovo\\Downloads\\major 11\\agritrust-backend\\ml\\models\\tomato_resnet50_3class.pth",
+  "training_seconds": 3975.6,
+  "epochs_run": 3,
+  "test_accuracy": 0.84,
+  "macro_precision": 0.798,
+  "macro_recall": 0.8123,
+  "macro_f1": 0.7968,
+  "weighted_f1": 0.8359,
+  "confusion_matrix": [
+    [
+      679,
+      46,
+      18
+    ],
+    [
+      60,
+      179,
+      65
+    ],
+    [
+      5,
+      10,
+      213
+    ]
+  ],
+  "classification_report": "              precision    recall  f1-score   support\n\n       Fresh     0.9126    0.9139    0.9132       743\n    Moderate     0.7617    0.5888    0.6642       304\n     Spoiled     0.7196    0.9342    0.8130       228\n\n    accuracy                         0.8400      1275\n   macro avg     0.7980    0.8123    0.7968      1275\nweighted avg     0.8421    0.8400    0.8359      1275\n",
+  "history": {
+    "train_loss": [
+      0.7213272192375177,
+      0.580893512321502,
+      0.5267816911478115
+    ],
+    "train_acc": [
+      0.6868440322186966,
+      0.7852086892848426,
+      0.8213326824505736
+    ],
+    "val_loss": [
+      0.5981810770965204,
+      0.5339740601400049,
+      0.5097317016996988
+    ],
+    "val_acc": [
+      0.8,
+      0.8253658536585365,
+      0.833170731707317
+    ],
+    "val_macro_f1": [
+      0.7775021515759044,
+      0.7845889221623192,
+      0.7885144124168514
+    ]
+  }
+}

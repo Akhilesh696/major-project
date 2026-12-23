@@ -1,0 +1,59 @@
+{
+  "crop": "Potato",
+  "architecture": "baseline_cnn",
+  "model_version": "1.0.0",
+  "checkpoint": "C:\\Users\\Lenovo\\Downloads\\major 11\\agritrust-backend\\ml\\models\\potato_baseline_cnn_2class.pth",
+  "classes": [
+    "Fresh",
+    "Spoiled"
+  ],
+  "num_classes": 2,
+  "input_size": 128,
+  "train_samples": 448,
+  "val_samples": 95,
+  "test_samples": 97,
+  "training_seconds": 129.44,
+  "epochs_run": 4,
+  "test_accuracy": 0.7835,
+  "macro_precision": 0.7799,
+  "macro_recall": 0.7733,
+  "macro_f1": 0.7758,
+  "weighted_f1": 0.7822,
+  "confusion_matrix": [
+    [
+      29,
+      12
+    ],
+    [
+      9,
+      47
+    ]
+  ],
+  "classification_report": "              precision    recall  f1-score   support\n\n       Fresh     0.7632    0.7073    0.7342        41\n     Spoiled     0.7966    0.8393    0.8174        56\n\n    accuracy                         0.7835        97\n   macro avg     0.7799    0.7733    0.7758        97\nweighted avg     0.7825    0.7835    0.7822        97\n",
+  "history": {
+    "train_loss": [
+      0.9056,
+      0.5538,
+      0.4978,
+      0.4658
+    ],
+    "train_acc": [
+      0.6004,
+      0.7321,
+      0.7545,
+      0.7969
+    ],
+    "val_loss": [
+      0.5898,
+      0.4807,
+      0.5345,
+      0.4388
+    ],
+    "val_acc": [
+      0.6632,
+      0.8,
+      0.7368,
+      0.8
+    ]
+  }
+}

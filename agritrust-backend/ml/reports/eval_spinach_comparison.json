@@ -1,0 +1,26 @@
+{
+  "crop": "Spinach",
+  "bestModel": "efficientnet_b0",
+  "bestAccuracy": 0.8214,
+  "bestMacroF1": 0.8177,
+  "models": [
+    {
+      "architecture": "mobilenet_v3_small",
+      "test_accuracy": 0.5357,
+      "macro_precision": 0.6346,
+      "macro_recall": 0.5357,
+      "macro_f1": 0.4313,
+      "weighted_f1": 0.4313,
+      "checkpoint": "D:/agritrust_ml_store/models\\spinach_mobilenet_v3_small_2class.pth"
+    },
+    {
+      "architecture": "efficientnet_b0",
+      "test_accuracy": 0.8214,
+      "macro_precision": 0.85,
+      "macro_recall": 0.8214,
+      "macro_f1": 0.8177,
+      "weighted_f1": 0.8177,
+      "checkpoint": "D:/agritrust_ml_store/models\\spinach_efficientnet_b0_2class.pth"
+    }
+  ]
+}

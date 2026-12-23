@@ -1,0 +1,59 @@
+{
+  "crop": "Radish",
+  "architecture": "efficientnet_b0",
+  "model_version": "1.0.0",
+  "checkpoint": "D:/agritrust_ml_store/models\\radish_efficientnet_b0_2class.pth",
+  "classes": [
+    "Fresh",
+    "Spoiled"
+  ],
+  "num_classes": 2,
+  "input_size": 224,
+  "train_samples": 250,
+  "val_samples": 54,
+  "test_samples": 56,
+  "training_seconds": 487.85,
+  "epochs_run": 4,
+  "test_accuracy": 1.0,
+  "macro_precision": 1.0,
+  "macro_recall": 1.0,
+  "macro_f1": 1.0,
+  "weighted_f1": 1.0,
+  "confusion_matrix": [
+    [
+      28,
+      0
+    ],
+    [
+      0,
+      28
+    ]
+  ],
+  "classification_report": "              precision    recall  f1-score   support\n\n       Fresh     1.0000    1.0000    1.0000        28\n     Spoiled     1.0000    1.0000    1.0000        28\n\n    accuracy                         1.0000        56\n   macro avg     1.0000    1.0000    1.0000        56\nweighted avg     1.0000    1.0000    1.0000        56\n",
+  "history": {
+    "train_loss": [
+      0.2558,
+      0.1293,
+      0.0761,
+      0.1311
+    ],
+    "train_acc": [
+      0.9,
+      0.972,
+      0.988,
+      0.952
+    ],
+    "val_loss": [
+      0.0197,
+      0.0065,
+      0.0073,
+      0.012
+    ],
+    "val_acc": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "crop": "Potato",
+  "architecture": "efficientnet_b0",
+  "model_version": "1.0.0",
+  "checkpoint": "C:\\Users\\Lenovo\\Downloads\\major 11\\agritrust-backend\\ml\\models\\potato_efficientnet_b0_2class.pth",
+  "classes": [
+    "Fresh",
+    "Spoiled"
+  ],
+  "num_classes": 2,
+  "input_size": 224,
+  "train_samples": 448,
+  "val_samples": 95,
+  "test_samples": 97,
+  "training_seconds": 583.03,
+  "epochs_run": 3,
+  "test_accuracy": 0.8351,
+  "macro_precision": 0.8456,
+  "macro_recall": 0.8179,
+  "macro_f1": 0.8252,
+  "weighted_f1": 0.8316,
+  "confusion_matrix": [
+    [
+      29,
+      12
+    ],
+    [
+      4,
+      52
+    ]
+  ],
+  "classification_report": "              precision    recall  f1-score   support\n\n       Fresh     0.8788    0.7073    0.7838        41\n     Spoiled     0.8125    0.9286    0.8667        56\n\n    accuracy                         0.8351        97\n   macro avg     0.8456    0.8179    0.8252        97\nweighted avg     0.8405    0.8351    0.8316        97\n",
+  "history": {
+    "train_loss": [
+      0.4547,
+      0.2863,
+      0.2091
+    ],
+    "train_acc": [
+      0.7991,
+      0.904,
+      0.9152
+    ],
+    "val_loss": [
+      0.2634,
+      0.3466,
+      0.3522
+    ],
+    "val_acc": [
+      0.9158,
+      0.8421,
+      0.8947
+    ]
+  }
+}

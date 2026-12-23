@@ -1,0 +1,37 @@
+.page { max-width: 900px; margin: 0 auto; animation: fadeIn 0.3s ease-out; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+.title { font-size: 1.5rem; font-weight: 700; color: var(--gray-900); margin-bottom: 1.5rem; }
+.layout { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+.summary, .paymentSection { background: var(--white); border-radius: var(--radius-lg); border: 1px solid var(--gray-100); box-shadow: var(--shadow); padding: 1.75rem; }
+.sectionTitle { font-size: 1rem; font-weight: 700; color: var(--gray-800); margin-bottom: 1.25rem; }
+.batchCard { display: flex; gap: 1rem; margin-bottom: 1.5rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--gray-100); }
+.batchImg { width: 80px; height: 80px; border-radius: var(--radius); overflow: hidden; background: var(--gray-100); flex-shrink: 0; display: flex; align-items: center; justify-content: center; font-size: 2rem; }
+.batchImg img { width: 100%; height: 100%; object-fit: cover; }
+.batchInfo { flex: 1; }
+.batchId { font-size: 0.75rem; font-family: monospace; color: var(--gray-500); margin-bottom: 0.25rem; }
+.batchName { font-size: 1rem; font-weight: 700; color: var(--gray-900); margin-bottom: 0.25rem; }
+.batchMeta { font-size: 0.8rem; color: var(--gray-500); margin-bottom: 0.5rem; }
+.priceBreakdown { display: flex; flex-direction: column; gap: 0.75rem; margin-bottom: 1.25rem; }
+.priceRow { display: flex; justify-content: space-between; font-size: 0.9rem; color: var(--gray-600); }
+.totalRow { font-size: 1.0625rem; font-weight: 700; color: var(--gray-900); padding-top: 0.75rem; border-top: 1px solid var(--gray-200); }
+.trustBadge { display: flex; align-items: center; gap: 0.5rem; font-size: 0.8rem; color: var(--success); font-weight: 500; }
+.razorpayNote { display: flex; align-items: center; gap: 0.875rem; background: var(--gray-50); border-radius: var(--radius); padding: 1rem 1.25rem; margin-bottom: 1.5rem; }
+.razorpayTitle { font-size: 0.9rem; font-weight: 600; color: var(--gray-800); }
+.razorpayDesc { font-size: 0.8rem; color: var(--gray-500); }
+.processingBox { text-align: center; padding: 1.5rem; background: var(--primary-50); border-radius: var(--radius); margin-bottom: 1rem; }
+.paySpinner { width: 36px; height: 36px; border: 3px solid var(--primary-light); border-top-color: var(--primary); border-radius: 50%; animation: spin 0.7s linear infinite; margin: 0 auto 0.75rem; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.processingNote { font-size: 0.75rem; color: var(--gray-500); margin-top: 0.25rem; }
+.errorBox { display: flex; align-items: center; gap: 0.5rem; background: var(--danger-light); color: var(--danger); padding: 0.75rem 1rem; border-radius: var(--radius); font-size: 0.875rem; margin-bottom: 1rem; }
+.mockNote { font-size: 0.75rem; color: var(--gray-400); text-align: center; margin-top: 0.75rem; }
+.resultPage { min-height: 60vh; display: flex; align-items: center; justify-content: center; }
+.successCard, .failedCard { background: var(--white); border-radius: var(--radius-xl); box-shadow: var(--shadow-xl); padding: 3rem 2.5rem; text-align: center; max-width: 420px; width: 100%; }
+.successIcon { color: var(--success); margin-bottom: 1.25rem; display: flex; justify-content: center; }
+.successTitle { font-size: 1.5rem; font-weight: 700; color: var(--gray-900); margin-bottom: 0.75rem; }
+.successDesc { font-size: 0.9rem; color: var(--gray-600); margin-bottom: 0.75rem; }
+.successAmount { font-size: 2rem; font-weight: 800; color: var(--success); margin-bottom: 0.75rem; }
+.redirectNote { font-size: 0.8rem; color: var(--gray-400); }
+.failedIcon { color: var(--danger); margin-bottom: 1.25rem; display: flex; justify-content: center; }
+.failedTitle { font-size: 1.5rem; font-weight: 700; color: var(--gray-900); margin-bottom: 0.75rem; }
+.failedDesc { font-size: 0.9rem; color: var(--gray-600); margin-bottom: 1.5rem; }
+@media (max-width: 768px) { .layout { grid-template-columns: 1fr; } }

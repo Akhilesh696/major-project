@@ -1,0 +1,59 @@
+{
+  "crop": "Lettuce",
+  "architecture": "mobilenet_v3_small",
+  "model_version": "1.0.0",
+  "checkpoint": "D:/agritrust_ml_store/models\\lettuce_mobilenet_v3_small_2class.pth",
+  "classes": [
+    "Fresh",
+    "Spoiled"
+  ],
+  "num_classes": 2,
+  "input_size": 224,
+  "train_samples": 197,
+  "val_samples": 42,
+  "test_samples": 45,
+  "training_seconds": 95.45,
+  "epochs_run": 4,
+  "test_accuracy": 0.9111,
+  "macro_precision": 0.9375,
+  "macro_recall": 0.8824,
+  "macro_f1": 0.9,
+  "weighted_f1": 0.9081,
+  "confusion_matrix": [
+    [
+      28,
+      0
+    ],
+    [
+      4,
+      13
+    ]
+  ],
+  "classification_report": "              precision    recall  f1-score   support\n\n       Fresh     0.8750    1.0000    0.9333        28\n     Spoiled     1.0000    0.7647    0.8667        17\n\n    accuracy                         0.9111        45\n   macro avg     0.9375    0.8824    0.9000        45\nweighted avg     0.9222    0.9111    0.9081        45\n",
+  "history": {
+    "train_loss": [
+      0.3917,
+      0.1006,
+      0.0517,
+      0.0654
+    ],
+    "train_acc": [
+      0.8223,
+      0.9594,
+      0.9848,
+      0.9645
+    ],
+    "val_loss": [
+      0.604,
+      0.6919,
+      0.2954,
+      0.1686
+    ],
+    "val_acc": [
+      0.7381,
+      0.7619,
+      0.881,
+      0.9286
+    ]
+  }
+}

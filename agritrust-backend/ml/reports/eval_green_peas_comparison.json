@@ -1,0 +1,26 @@
+{
+  "crop": "Green Peas",
+  "bestModel": "efficientnet_b0",
+  "bestAccuracy": 0.875,
+  "bestMacroF1": 0.875,
+  "models": [
+    {
+      "architecture": "mobilenet_v3_small",
+      "test_accuracy": 0.7321,
+      "macro_precision": 0.7348,
+      "macro_recall": 0.7321,
+      "macro_f1": 0.7314,
+      "weighted_f1": 0.7314,
+      "checkpoint": "D:/agritrust_ml_store/models\\green_peas_mobilenet_v3_small_2class.pth"
+    },
+    {
+      "architecture": "efficientnet_b0",
+      "test_accuracy": 0.875,
+      "macro_precision": 0.8755,
+      "macro_recall": 0.875,
+      "macro_f1": 0.875,
+      "weighted_f1": 0.875,
+      "checkpoint": "D:/agritrust_ml_store/models\\green_peas_efficientnet_b0_2class.pth"
+    }
+  ]
+}

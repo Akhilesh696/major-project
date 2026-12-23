@@ -1,0 +1,28 @@
+.wrap { display: flex; flex-direction: column; align-items: center; gap: 0.75rem; }
+.spinner {
+  border-radius: 50%;
+  border-style: solid;
+  border-color: var(--gray-200);
+  border-top-color: var(--primary);
+  animation: spin 0.7s linear infinite;
+}
+.sm { width: 18px; height: 18px; border-width: 2px; }
+.md { width: 28px; height: 28px; border-width: 3px; }
+.lg { width: 40px; height: 40px; border-width: 4px; }
+.text { font-size: 0.875rem; color: var(--gray-500); }
+
+.page {
+  min-height: 60vh;
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: center; gap: 1rem;
+}
+.spinnerLg {
+  width: 48px; height: 48px;
+  border: 4px solid var(--gray-200);
+  border-top-color: var(--primary);
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}
+.pageText { font-size: 1rem; color: var(--gray-500); font-weight: 500; }
+
+@keyframes spin { to { transform: rotate(360deg); } }

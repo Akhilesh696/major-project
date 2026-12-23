@@ -1,0 +1,26 @@
+{
+  "crop": "Snake Gourd",
+  "bestModel": "efficientnet_b0",
+  "bestAccuracy": 1.0,
+  "bestMacroF1": 1.0,
+  "models": [
+    {
+      "architecture": "mobilenet_v3_small",
+      "test_accuracy": 0.9841,
+      "macro_precision": 0.9839,
+      "macro_recall": 0.9848,
+      "macro_f1": 0.9841,
+      "weighted_f1": 0.9841,
+      "checkpoint": "D:/agritrust_ml_store/models\\snake_gourd_mobilenet_v3_small_2class.pth"
+    },
+    {
+      "architecture": "efficientnet_b0",
+      "test_accuracy": 1.0,
+      "macro_precision": 1.0,
+      "macro_recall": 1.0,
+      "macro_f1": 1.0,
+      "weighted_f1": 1.0,
+      "checkpoint": "D:/agritrust_ml_store/models\\snake_gourd_efficientnet_b0_2class.pth"
+    }
+  ]
+}

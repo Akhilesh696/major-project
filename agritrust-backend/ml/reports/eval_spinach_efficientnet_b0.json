@@ -1,0 +1,55 @@
+{
+  "crop": "Spinach",
+  "architecture": "efficientnet_b0",
+  "model_version": "1.0.0",
+  "checkpoint": "D:/agritrust_ml_store/models\\spinach_efficientnet_b0_2class.pth",
+  "classes": [
+    "Fresh",
+    "Spoiled"
+  ],
+  "num_classes": 2,
+  "input_size": 224,
+  "train_samples": 250,
+  "val_samples": 54,
+  "test_samples": 56,
+  "training_seconds": 288.18,
+  "epochs_run": 3,
+  "test_accuracy": 0.8214,
+  "macro_precision": 0.85,
+  "macro_recall": 0.8214,
+  "macro_f1": 0.8177,
+  "weighted_f1": 0.8177,
+  "confusion_matrix": [
+    [
+      27,
+      1
+    ],
+    [
+      9,
+      19
+    ]
+  ],
+  "classification_report": "              precision    recall  f1-score   support\n\n       Fresh     0.7500    0.9643    0.8438        28\n     Spoiled     0.9500    0.6786    0.7917        28\n\n    accuracy                         0.8214        56\n   macro avg     0.8500    0.8214    0.8177        56\nweighted avg     0.8500    0.8214    0.8177        56\n",
+  "history": {
+    "train_loss": [
+      0.475,
+      0.3649,
+      0.3801
+    ],
+    "train_acc": [
+      0.752,
+      0.848,
+      0.856
+    ],
+    "val_loss": [
+      0.3223,
+      0.4382,
+      0.3651
+    ],
+    "val_acc": [
+      0.8889,
+      0.8333,
+      0.8333
+    ]
+  }
+}

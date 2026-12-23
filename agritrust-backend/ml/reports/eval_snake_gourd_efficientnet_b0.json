@@ -1,0 +1,59 @@
+{
+  "crop": "Snake Gourd",
+  "architecture": "efficientnet_b0",
+  "model_version": "1.0.0",
+  "checkpoint": "D:/agritrust_ml_store/models\\snake_gourd_efficientnet_b0_2class.pth",
+  "classes": [
+    "Fresh",
+    "Spoiled"
+  ],
+  "num_classes": 2,
+  "input_size": 224,
+  "train_samples": 294,
+  "val_samples": 63,
+  "test_samples": 63,
+  "training_seconds": 577.75,
+  "epochs_run": 4,
+  "test_accuracy": 1.0,
+  "macro_precision": 1.0,
+  "macro_recall": 1.0,
+  "macro_f1": 1.0,
+  "weighted_f1": 1.0,
+  "confusion_matrix": [
+    [
+      30,
+      0
+    ],
+    [
+      0,
+      33
+    ]
+  ],
+  "classification_report": "              precision    recall  f1-score   support\n\n       Fresh     1.0000    1.0000    1.0000        30\n     Spoiled     1.0000    1.0000    1.0000        33\n\n    accuracy                         1.0000        63\n   macro avg     1.0000    1.0000    1.0000        63\nweighted avg     1.0000    1.0000    1.0000        63\n",
+  "history": {
+    "train_loss": [
+      0.2269,
+      0.0891,
+      0.0228,
+      0.1977
+    ],
+    "train_acc": [
+      0.9082,
+      0.983,
+      0.9898,
+      0.949
+    ],
+    "val_loss": [
+      0.0466,
+      0.0365,
+      0.0035,
+      0.0154
+    ],
+    "val_acc": [
+      1.0,
+      0.9841,
+      1.0,
+      1.0
+    ]
+  }
+}

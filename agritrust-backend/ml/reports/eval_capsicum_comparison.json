@@ -1,0 +1,26 @@
+{
+  "crop": "Capsicum",
+  "bestModel": "mobilenet_v3_small",
+  "bestAccuracy": 1.0,
+  "bestMacroF1": 1.0,
+  "models": [
+    {
+      "architecture": "mobilenet_v3_small",
+      "test_accuracy": 1.0,
+      "macro_precision": 1.0,
+      "macro_recall": 1.0,
+      "macro_f1": 1.0,
+      "weighted_f1": 1.0,
+      "checkpoint": "D:/agritrust_ml_store/models\\capsicum_mobilenet_v3_small_2class.pth"
+    },
+    {
+      "architecture": "efficientnet_b0",
+      "test_accuracy": 1.0,
+      "macro_precision": 1.0,
+      "macro_recall": 1.0,
+      "macro_f1": 1.0,
+      "weighted_f1": 1.0,
+      "checkpoint": "D:/agritrust_ml_store/models\\capsicum_efficientnet_b0_2class.pth"
+    }
+  ]
+}

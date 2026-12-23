@@ -1,0 +1,59 @@
+{
+  "crop": "Green Peas",
+  "architecture": "efficientnet_b0",
+  "model_version": "1.0.0",
+  "checkpoint": "D:/agritrust_ml_store/models\\green_peas_efficientnet_b0_2class.pth",
+  "classes": [
+    "Fresh",
+    "Spoiled"
+  ],
+  "num_classes": 2,
+  "input_size": 224,
+  "train_samples": 250,
+  "val_samples": 54,
+  "test_samples": 56,
+  "training_seconds": 457.91,
+  "epochs_run": 4,
+  "test_accuracy": 0.875,
+  "macro_precision": 0.8755,
+  "macro_recall": 0.875,
+  "macro_f1": 0.875,
+  "weighted_f1": 0.875,
+  "confusion_matrix": [
+    [
+      25,
+      3
+    ],
+    [
+      4,
+      24
+    ]
+  ],
+  "classification_report": "              precision    recall  f1-score   support\n\n       Fresh     0.8621    0.8929    0.8772        28\n     Spoiled     0.8889    0.8571    0.8727        28\n\n    accuracy                         0.8750        56\n   macro avg     0.8755    0.8750    0.8750        56\nweighted avg     0.8755    0.8750    0.8750        56\n",
+  "history": {
+    "train_loss": [
+      0.4893,
+      0.4132,
+      0.4405,
+      0.357
+    ],
+    "train_acc": [
+      0.76,
+      0.812,
+      0.828,
+      0.836
+    ],
+    "val_loss": [
+      0.4671,
+      0.3058,
+      0.3498,
+      0.2712
+    ],
+    "val_acc": [
+      0.8148,
+      0.8889,
+      0.8519,
+      0.8889
+    ]
+  }
+}

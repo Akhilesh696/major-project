@@ -1,0 +1,26 @@
+{
+  "crop": "Cucumber",
+  "bestModel": "efficientnet_b0",
+  "bestAccuracy": 0.8939,
+  "bestMacroF1": 0.8937,
+  "models": [
+    {
+      "architecture": "mobilenet_v3_small",
+      "test_accuracy": 0.8939,
+      "macro_precision": 0.9032,
+      "macro_recall": 0.8939,
+      "macro_f1": 0.8933,
+      "weighted_f1": 0.8933,
+      "checkpoint": "D:/agritrust_ml_store/models\\cucumber_mobilenet_v3_small_2class.pth"
+    },
+    {
+      "architecture": "efficientnet_b0",
+      "test_accuracy": 0.8939,
+      "macro_precision": 0.8972,
+      "macro_recall": 0.8939,
+      "macro_f1": 0.8937,
+      "weighted_f1": 0.8937,
+      "checkpoint": "D:/agritrust_ml_store/models\\cucumber_efficientnet_b0_2class.pth"
+    }
+  ]
+}

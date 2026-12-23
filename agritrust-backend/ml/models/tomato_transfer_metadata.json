@@ -1,0 +1,43 @@
+{
+  "model_type": "TomatoTransferClassifier(MobileNetV3-Small)",
+  "classes": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+  ],
+  "class_to_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2,
+    "3": 3,
+    "4": 4,
+    "5": 5,
+    "6": 6,
+    "7": 7,
+    "8": 8,
+    "9": 9
+  },
+  "input_size": [
+    224,
+    224
+  ],
+  "best_val_accuracy": 0.5463414634146342,
+  "best_val_macro_f1": 0.3764098194203771,
+  "test_accuracy": 0.5309803921568628,
+  "test_macro_f1": 0.34867266716269146,
+  "grade_accuracy": 0.832156862745098,
+  "grade_macro_f1": 0.795631334928832,
+  "epochs": 5,
+  "batch_size": 32,
+  "device": "cpu",
+  "imbalance_fix": "weighted_random_sampler_only (removed duplicate loss class_weights)",
+  "loss": "CrossEntropyLoss(label_smoothing=0.05)",
+  "note": "Saved separately without overwriting tomato_classifier.pth."
+}

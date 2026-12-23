@@ -1,0 +1,55 @@
+{
+  "crop": "Radish",
+  "architecture": "mobilenet_v3_small",
+  "model_version": "1.0.0",
+  "checkpoint": "D:/agritrust_ml_store/models\\radish_mobilenet_v3_small_2class.pth",
+  "classes": [
+    "Fresh",
+    "Spoiled"
+  ],
+  "num_classes": 2,
+  "input_size": 224,
+  "train_samples": 250,
+  "val_samples": 54,
+  "test_samples": 56,
+  "training_seconds": 90.97,
+  "epochs_run": 3,
+  "test_accuracy": 1.0,
+  "macro_precision": 1.0,
+  "macro_recall": 1.0,
+  "macro_f1": 1.0,
+  "weighted_f1": 1.0,
+  "confusion_matrix": [
+    [
+      28,
+      0
+    ],
+    [
+      0,
+      28
+    ]
+  ],
+  "classification_report": "              precision    recall  f1-score   support\n\n       Fresh     1.0000    1.0000    1.0000        28\n     Spoiled     1.0000    1.0000    1.0000        28\n\n    accuracy                         1.0000        56\n   macro avg     1.0000    1.0000    1.0000        56\nweighted avg     1.0000    1.0000    1.0000        56\n",
+  "history": {
+    "train_loss": [
+      0.3032,
+      0.1349,
+      0.0629
+    ],
+    "train_acc": [
+      0.86,
+      0.952,
+      0.98
+    ],
+    "val_loss": [
+      0.1427,
+      0.2385,
+      0.1729
+    ],
+    "val_acc": [
+      0.9444,
+      0.9074,
+      0.9259
+    ]
+  }
+}

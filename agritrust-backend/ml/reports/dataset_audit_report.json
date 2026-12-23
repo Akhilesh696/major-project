@@ -1,0 +1,82 @@
+{
+  "dataset": "fgrade (Tomato Storage Days 1-10)",
+  "data_root": "C:\\Users\\Lenovo\\Downloads\\major 11\\agritrust-backend\\ml\\data\\fgrade\\data",
+  "training_set": {
+    "exists": true,
+    "total_images": 5122,
+    "corrupted_count": 0,
+    "corrupted_files": [],
+    "class_counts": {
+      "0": 2368,
+      "1": 306,
+      "2": 306,
+      "3": 306,
+      "4": 306,
+      "5": 306,
+      "6": 306,
+      "7": 306,
+      "8": 306,
+      "9": 306
+    },
+    "grade_counts": {
+      "Fresh": 2980,
+      "Moderate": 1224,
+      "Spoiled": 918
+    },
+    "imbalance_ratio": 7.74,
+    "image_modes": {
+      "RGB": 5122
+    },
+    "top_resolutions": {
+      "326x262": 8,
+      "322x262": 7,
+      "306x254": 7,
+      "326x260": 7,
+      "308x253": 6
+    },
+    "internal_duplicate_groups": 2,
+    "internal_duplicate_extra_files": 2
+  },
+  "testing_set": {
+    "exists": true,
+    "total_images": 1275,
+    "corrupted_count": 0,
+    "corrupted_files": [],
+    "class_counts": {
+      "0": 591,
+      "1": 76,
+      "2": 76,
+      "3": 76,
+      "4": 76,
+      "5": 76,
+      "6": 76,
+      "7": 76,
+      "8": 76,
+      "9": 76
+    },
+    "grade_counts": {
+      "Fresh": 743,
+      "Moderate": 304,
+      "Spoiled": 228
+    },
+    "imbalance_ratio": 7.78,
+    "image_modes": {
+      "RGB": 1275
+    },
+    "top_resolutions": {
+      "324x258": 5,
+      "318x254": 4,
+      "311x249": 4,
+      "338x262": 3,
+      "310x256": 3
+    },
+    "internal_duplicate_groups": 2,
+    "internal_duplicate_extra_files": 2
+  },
+  "leakage_check": {
+    "filename_overlap_count": 0,
+    "exact_hash_overlap_count": 1,
+    "leakage_detected": true
+  },
+  "other_vegetables_datasets": "None present in ml/data; marked pending_model_training."
+}

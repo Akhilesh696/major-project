@@ -1,0 +1,55 @@
+{
+  "crop": "Lettuce",
+  "architecture": "efficientnet_b0",
+  "model_version": "1.0.0",
+  "checkpoint": "D:/agritrust_ml_store/models\\lettuce_efficientnet_b0_2class.pth",
+  "classes": [
+    "Fresh",
+    "Spoiled"
+  ],
+  "num_classes": 2,
+  "input_size": 224,
+  "train_samples": 197,
+  "val_samples": 42,
+  "test_samples": 45,
+  "training_seconds": 264.38,
+  "epochs_run": 3,
+  "test_accuracy": 1.0,
+  "macro_precision": 1.0,
+  "macro_recall": 1.0,
+  "macro_f1": 1.0,
+  "weighted_f1": 1.0,
+  "confusion_matrix": [
+    [
+      28,
+      0
+    ],
+    [
+      0,
+      17
+    ]
+  ],
+  "classification_report": "              precision    recall  f1-score   support\n\n       Fresh     1.0000    1.0000    1.0000        28\n     Spoiled     1.0000    1.0000    1.0000        17\n\n    accuracy                         1.0000        45\n   macro avg     1.0000    1.0000    1.0000        45\nweighted avg     1.0000    1.0000    1.0000        45\n",
+  "history": {
+    "train_loss": [
+      0.2741,
+      0.1597,
+      0.244
+    ],
+    "train_acc": [
+      0.9239,
+      0.9594,
+      0.9036
+    ],
+    "val_loss": [
+      0.035,
+      0.0603,
+      0.0829
+    ],
+    "val_acc": [
+      0.9762,
+      1.0,
+      0.9762
+    ]
+  }
+}

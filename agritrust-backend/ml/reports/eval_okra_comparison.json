@@ -1,0 +1,26 @@
+{
+  "crop": "Okra",
+  "bestModel": "mobilenet_v3_small",
+  "bestAccuracy": 0.9394,
+  "bestMacroF1": 0.9393,
+  "models": [
+    {
+      "architecture": "mobilenet_v3_small",
+      "test_accuracy": 0.9394,
+      "macro_precision": 0.941,
+      "macro_recall": 0.9394,
+      "macro_f1": 0.9393,
+      "weighted_f1": 0.9393,
+      "checkpoint": "D:/agritrust_ml_store/models\\okra_mobilenet_v3_small_2class.pth"
+    },
+    {
+      "architecture": "efficientnet_b0",
+      "test_accuracy": 0.8636,
+      "macro_precision": 0.8722,
+      "macro_recall": 0.8636,
+      "macro_f1": 0.8628,
+      "weighted_f1": 0.8628,
+      "checkpoint": "D:/agritrust_ml_store/models\\okra_efficientnet_b0_2class.pth"
+    }
+  ]
+}

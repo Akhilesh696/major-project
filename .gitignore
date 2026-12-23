@@ -1,0 +1,50 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+.venv/
+venv/
+
+# Python cache & artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Database & user uploads
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+uploads/
+
+# Build outputs
+dist/
+dist-ssr/
+build/
+
+# Hardhat cache & compiled artifacts
+agritrust-contracts/cache/
+agritrust-contracts/artifacts/
+agritrust-contracts/typechain/
+agritrust-contracts/typechain-types/
+coverage/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor / OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.local

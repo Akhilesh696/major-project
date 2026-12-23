@@ -1,0 +1,30 @@
+{
+  "crop": "Tomato",
+  "createdAt": "2026-12-06T11:46:43.785138+00:00",
+  "splits": {
+    "train": {
+      "total": 4469,
+      "classDistribution": {
+        "fresh": 2597,
+        "moderate": 1070,
+        "spoiled": 802
+      }
+    },
+    "validation": {
+      "total": 957,
+      "classDistribution": {
+        "fresh": 561,
+        "moderate": 226,
+        "spoiled": 170
+      }
+    },
+    "test": {
+      "total": 966,
+      "classDistribution": {
+        "fresh": 563,
+        "spoiled": 172,
+        "moderate": 231
+      }
+    }
+  }
+}

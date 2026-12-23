@@ -1,0 +1,530 @@
+{
+  "Onion": {
+    "cropName": "Onion",
+    "state": "Karnataka",
+    "status": "ok",
+    "recordCount": 931,
+    "uniqueDays": 305,
+    "missingDaysInSpan": 266,
+    "dateRange": {
+      "start": "2021-01-01",
+      "end": "2022-07-25"
+    },
+    "priceStats": {
+      "meanModal": 15.24,
+      "stdModal": 6.06,
+      "minObserved": 1.0,
+      "maxObserved": 52.0,
+      "volatilityPct": 39.76,
+      "highVolatilityAlert": true
+    },
+    "arrivalAnalysis": {
+      "totalArrivalRecorded": 4359907.0,
+      "priceVsArrivalCorrelation": 0.398,
+      "note": "Mandi arrival quantity reflects market supply arrivals, not direct consumer demand."
+    },
+    "weeklyTrendTail": [
+      {
+        "week": "2022-04-03",
+        "avgModal": 11.88
+      },
+      {
+        "week": "2022-04-10",
+        "avgModal": 8.07
+      },
+      {
+        "week": "2022-04-17",
+        "avgModal": 10.5
+      },
+      {
+        "week": "2022-05-15",
+        "avgModal": 8.76
+      },
+      {
+        "week": "2022-05-29",
+        "avgModal": 13.0
+      },
+      {
+        "week": "2022-06-05",
+        "avgModal": 10.71
+      },
+      {
+        "week": "2022-06-26",
+        "avgModal": 8.0
+      },
+      {
+        "week": "2022-07-03",
+        "avgModal": 11.22
+      },
+      {
+        "week": "2022-07-10",
+        "avgModal": 15.0
+      },
+      {
+        "week": "2022-07-17",
+        "avgModal": 14.97
+      },
+      {
+        "week": "2022-07-24",
+        "avgModal": 10.95
+      },
+      {
+        "week": "2022-07-31",
+        "avgModal": 9.76
+      }
+    ],
+    "monthlyTrend": [
+      {
+        "month": "2021-01",
+        "avgModal": 21.57
+      },
+      {
+        "month": "2021-02",
+        "avgModal": 29.58
+      },
+      {
+        "month": "2021-03",
+        "avgModal": 12.83
+      },
+      {
+        "month": "2021-04",
+        "avgModal": 8.92
+      },
+      {
+        "month": "2021-05",
+        "avgModal": 11.58
+      },
+      {
+        "month": "2021-06",
+        "avgModal": 16.55
+      },
+      {
+        "month": "2021-07",
+        "avgModal": 14.91
+      },
+      {
+        "month": "2021-08",
+        "avgModal": 12.5
+      },
+      {
+        "month": "2021-09",
+        "avgModal": 9.98
+      },
+      {
+        "month": "2021-10",
+        "avgModal": 19.04
+      },
+      {
+        "month": "2021-11",
+        "avgModal": 17.28
+      },
+      {
+        "month": "2021-12",
+        "avgModal": 17.4
+      },
+      {
+        "month": "2022-01",
+        "avgModal": 13.28
+      },
+      {
+        "month": "2022-02",
+        "avgModal": 15.51
+      },
+      {
+        "month": "2022-03",
+        "avgModal": 10.76
+      },
+      {
+        "month": "2022-04",
+        "avgModal": 10.09
+      },
+      {
+        "month": "2022-05",
+        "avgModal": 10.15
+      },
+      {
+        "month": "2022-06",
+        "avgModal": 10.54
+      },
+      {
+        "month": "2022-07",
+        "avgModal": 12.54
+      }
+    ],
+    "marketComparison": [
+      {
+        "marketId": "MKT-KAR-CHICKBALLAPUR_KNT",
+        "marketName": "CHICKBALLAPUR(KNT)",
+        "district": "Chikkaballapur",
+        "records": 13,
+        "avgModal": 24.85,
+        "minPrice": 13.0,
+        "maxPrice": 50.0,
+        "latestDate": "2021-12-25"
+      },
+      {
+        "marketId": "MKT-KAR-MYSORE_BANDIPALYA_KNT",
+        "marketName": "MYSORE -BANDIPALYA (KNT)",
+        "district": "Mysuru",
+        "records": 8,
+        "avgModal": 24.56,
+        "minPrice": 8.0,
+        "maxPrice": 40.0,
+        "latestDate": "2022-03-15"
+      },
+      {
+        "marketId": "MKT-KAR-KOLAR_KNT",
+        "marketName": "KOLAR(KNT)",
+        "district": "Kolar",
+        "records": 26,
+        "avgModal": 24.24,
+        "minPrice": 3.3,
+        "maxPrice": 40.0,
+        "latestDate": "2022-06-03"
+      },
+      {
+        "marketId": "MKT-KAR-BANGALORE",
+        "marketName": "BANGALORE",
+        "district": "Bengaluru Urban",
+        "records": 159,
+        "avgModal": 21.26,
+        "minPrice": 5.0,
+        "maxPrice": 46.0,
+        "latestDate": "2022-04-02"
+      },
+      {
+        "marketId": "MKT-KAR-CHINTAMANI_KNT",
+        "marketName": "CHINTAMANI (KNT)",
+        "district": "Chikkaballapur",
+        "records": 10,
+        "avgModal": 21.15,
+        "minPrice": 10.0,
+        "maxPrice": 40.0,
+        "latestDate": "2022-07-07"
+      },
+      {
+        "marketId": "MKT-KAR-HASSAN_KNT",
+        "marketName": "HASSAN(KNT)",
+        "district": "Hassan",
+        "records": 2,
+        "avgModal": 20.25,
+        "minPrice": 6.0,
+        "maxPrice": 33.0,
+        "latestDate": "2021-11-18"
+      },
+      {
+        "marketId": "MKT-KAR-BELGAUM_KNT",
+        "marketName": "BELGAUM(KNT)",
+        "district": "Belagavi",
+        "records": 24,
+        "avgModal": 17.75,
+        "minPrice": 3.0,
+        "maxPrice": 45.0,
+        "latestDate": "2022-07-16"
+      },
+      {
+        "marketId": "MKT-KAR-BANGALORE_FRESH",
+        "marketName": "BANGALORE (FRESH)",
+        "district": "Bengaluru Urban",
+        "records": 141,
+        "avgModal": 17.46,
+        "minPrice": 2.0,
+        "maxPrice": 35.0,
+        "latestDate": "2022-04-02"
+      },
+      {
+        "marketId": "MKT-KAR-BIJAPUR_KNT",
+        "marketName": "BIJAPUR(KNT)",
+        "district": "Vijayapura",
+        "records": 30,
+        "avgModal": 15.7,
+        "minPrice": 1.0,
+        "maxPrice": 45.0,
+        "latestDate": "2022-07-25"
+      },
+      {
+        "marketId": "MKT-KAR-RAICHUR_KNT",
+        "marketName": "RAICHUR(KNT)",
+        "district": "Raichur",
+        "records": 124,
+        "avgModal": 14.53,
+        "minPrice": 2.0,
+        "maxPrice": 42.1,
+        "latestDate": "2022-07-25"
+      },
+      {
+        "marketId": "MKT-KAR-DHAVANGERE_KNT",
+        "marketName": "DHAVANGERE(KNT)",
+        "district": "Davanagere",
+        "records": 179,
+        "avgModal": 12.77,
+        "minPrice": 1.0,
+        "maxPrice": 40.0,
+        "latestDate": "2022-07-25"
+      },
+      {
+        "marketId": "MKT-KAR-HUBLI_KNT",
+        "marketName": "HUBLI(KNT)",
+        "district": "Dharwad",
+        "records": 213,
+        "avgModal": 12.37,
+        "minPrice": 1.5,
+        "maxPrice": 52.0,
+        "latestDate": "2022-07-25"
+      }
+    ]
+  },
+  "Tomato": {
+    "cropName": "Tomato",
+    "state": "Karnataka",
+    "status": "ok",
+    "recordCount": 2376,
+    "uniqueDays": 165,
+    "missingDaysInSpan": 0,
+    "dateRange": {
+      "start": "2025-11-07",
+      "end": "2026-04-20"
+    },
+    "priceStats": {
+      "meanModal": 18.46,
+      "stdModal": 8.03,
+      "minObserved": 2.0,
+      "maxObserved": 150.0,
+      "volatilityPct": 43.48,
+      "highVolatilityAlert": true
+    },
+    "arrivalAnalysis": {
+      "totalArrivalRecorded": 109257.7,
+      "priceVsArrivalCorrelation": -0.4849,
+      "note": "Mandi arrival quantity reflects market supply arrivals, not direct consumer demand."
+    },
+    "weeklyTrendTail": [
+      {
+        "week": "2026-02-08",
+        "avgModal": 12.64
+      },
+      {
+        "week": "2026-02-15",
+        "avgModal": 12.39
+      },
+      {
+        "week": "2026-02-22",
+        "avgModal": 12.69
+      },
+      {
+        "week": "2026-03-01",
+        "avgModal": 10.84
+      },
+      {
+        "week": "2026-03-08",
+        "avgModal": 10.56
+      },
+      {
+        "week": "2026-03-15",
+        "avgModal": 10.66
+      },
+      {
+        "week": "2026-03-22",
+        "avgModal": 11.22
+      },
+      {
+        "week": "2026-03-29",
+        "avgModal": 10.89
+      },
+      {
+        "week": "2026-04-05",
+        "avgModal": 11.16
+      },
+      {
+        "week": "2026-04-12",
+        "avgModal": 12.86
+      },
+      {
+        "week": "2026-04-19",
+        "avgModal": 15.96
+      },
+      {
+        "week": "2026-04-26",
+        "avgModal": 22.5
+      }
+    ],
+    "monthlyTrend": [
+      {
+        "month": "2025-11",
+        "avgModal": 22.15
+      },
+      {
+        "month": "2025-12",
+        "avgModal": 28.16
+      },
+      {
+        "month": "2026-01",
+        "avgModal": 22.09
+      },
+      {
+        "month": "2026-02",
+        "avgModal": 12.21
+      },
+      {
+        "month": "2026-03",
+        "avgModal": 10.81
+      },
+      {
+        "month": "2026-04",
+        "avgModal": 14.01
+      }
+    ],
+    "marketComparison": [
+      {
+        "marketId": "MKT-KAR-KOLLEGAL_APMC",
+        "marketName": "Kollegal APMC",
+        "district": "Chamrajnagar",
+        "records": 5,
+        "avgModal": 46.0,
+        "minPrice": 40.0,
+        "maxPrice": 60.0,
+        "latestDate": "2026-01-09"
+      },
+      {
+        "marketId": "MKT-KAR-K_R_NAGAR_APMC",
+        "marketName": "K.R.Nagar APMC",
+        "district": "Mysore",
+        "records": 1,
+        "avgModal": 30.35,
+        "minPrice": 21.87,
+        "maxPrice": 40.0,
+        "latestDate": "2026-01-21"
+      },
+      {
+        "marketId": "MKT-KAR-CHANNARAYAPATNA_APMC",
+        "marketName": "Channarayapatna APMC",
+        "district": "Hassan",
+        "records": 8,
+        "avgModal": 30.0,
+        "minPrice": 30.0,
+        "maxPrice": 40.0,
+        "latestDate": "2026-04-17"
+      },
+      {
+        "marketId": "MKT-KAR-NANJANGUD_APMC",
+        "marketName": "Nanjangud APMC",
+        "district": "Mysore",
+        "records": 50,
+        "avgModal": 25.05,
+        "minPrice": 9.99,
+        "maxPrice": 46.66,
+        "latestDate": "2026-04-17"
+      },
+      {
+        "marketId": "MKT-KAR-BINNY_MILL_F_V_BANGALORE",
+        "marketName": "Binny Mill (F&V), Bangalore APMC",
+        "district": "Bangalore",
+        "records": 100,
+        "avgModal": 25.05,
+        "minPrice": 10.0,
+        "maxPrice": 54.0,
+        "latestDate": "2026-04-18"
+      },
+      {
+        "marketId": "MKT-KAR-RAMANAGARA_APMC",
+        "marketName": "Ramanagara APMC",
+        "district": "Bangalore",
+        "records": 155,
+        "avgModal": 22.49,
+        "minPrice": 4.0,
+        "maxPrice": 65.0,
+        "latestDate": "2026-04-20"
+      },
+      {
+        "marketId": "MKT-KAR-GUNDLUPET_APMC",
+        "marketName": "Gundlupet APMC",
+        "district": "Chamrajnagar",
+        "records": 113,
+        "avgModal": 21.65,
+        "minPrice": 6.0,
+        "maxPrice": 52.0,
+        "latestDate": "2026-04-18"
+      },
+      {
+        "marketId": "MKT-KAR-GOWRIBIDANOOR_APMC",
+        "marketName": "Gowribidanoor APMC",
+        "district": "Kolar",
+        "records": 87,
+        "avgModal": 21.25,
+        "minPrice": 6.0,
+        "maxPrice": 55.0,
+        "latestDate": "2026-04-18"
+      },
+      {
+        "marketId": "MKT-KAR-CHIKKAMAGALORE_APMC",
+        "marketName": "Chikkamagalore APMC",
+        "district": "Chikmagalur",
+        "records": 100,
+        "avgModal": 21.25,
+        "minPrice": 11.11,
+        "maxPrice": 39.2,
+        "latestDate": "2026-04-18"
+      },
+      {
+        "marketId": "MKT-KAR-CHAMARAJ_NAGAR_APMC",
+        "marketName": "Chamaraj Nagar APMC",
+        "district": "Chamrajnagar",
+        "records": 133,
+        "avgModal": 21.12,
+        "minPrice": 3.0,
+        "maxPrice": 50.0,
+        "latestDate": "2026-04-20"
+      },
+      {
+        "marketId": "MKT-KAR-SRINIVASAPUR_APMC",
+        "marketName": "Srinivasapur APMC",
+        "district": "Kolar",
+        "records": 22,
+        "avgModal": 19.85,
+        "minPrice": 4.66,
+        "maxPrice": 46.66,
+        "latestDate": "2026-04-17"
+      },
+      {
+        "marketId": "MKT-KAR-RANEBENNUR_APMC",
+        "marketName": "Ranebennur APMC",
+        "district": "Haveri",
+        "records": 146,
+        "avgModal": 19.84,
+        "minPrice": 5.0,
+        "maxPrice": 30.0,
+        "latestDate": "2026-04-18"
+      },
+      {
+        "marketId": "MKT-KAR-DODDABALLA_PUR_APMC",
+        "marketName": "Doddaballa Pur APMC",
+        "district": "Bangalore",
+        "records": 76,
+        "avgModal": 18.63,
+        "minPrice": 7.0,
+        "maxPrice": 50.0,
+        "latestDate": "2026-04-18"
+      },
+      {
+        "marketId": "MKT-KAR-BELGAUM_APMC",
+        "marketName": "Belgaum APMC",
+        "district": "Belgaum",
+        "records": 10,
+        "avgModal": 18.4,
+        "minPrice": 7.5,
+        "maxPrice": 50.0,
+        "latestDate": "2026-04-17"
+      },
+      {
+        "marketId": "MKT-KAR-TUMKUR_APMC",
+        "marketName": "Tumkur APMC",
+        "district": "Tumkur",
+        "records": 11,
+        "avgModal": 17.05,
+        "minPrice": 4.0,
+        "maxPrice": 44.0,
+        "latestDate": "2026-04-09"
+      }
+    ]
+  }
+}

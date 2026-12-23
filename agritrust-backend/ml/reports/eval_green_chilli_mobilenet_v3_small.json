@@ -1,0 +1,59 @@
+{
+  "crop": "Green Chilli",
+  "architecture": "mobilenet_v3_small",
+  "model_version": "1.0.0",
+  "checkpoint": "D:/agritrust_ml_store/models\\green_chilli_mobilenet_v3_small_2class.pth",
+  "classes": [
+    "Fresh",
+    "Spoiled"
+  ],
+  "num_classes": 2,
+  "input_size": 224,
+  "train_samples": 250,
+  "val_samples": 54,
+  "test_samples": 56,
+  "training_seconds": 130.79,
+  "epochs_run": 4,
+  "test_accuracy": 0.9464,
+  "macro_precision": 0.947,
+  "macro_recall": 0.9464,
+  "macro_f1": 0.9464,
+  "weighted_f1": 0.9464,
+  "confusion_matrix": [
+    [
+      27,
+      1
+    ],
+    [
+      2,
+      26
+    ]
+  ],
+  "classification_report": "              precision    recall  f1-score   support\n\n       Fresh     0.9310    0.9643    0.9474        28\n     Spoiled     0.9630    0.9286    0.9455        28\n\n    accuracy                         0.9464        56\n   macro avg     0.9470    0.9464    0.9464        56\nweighted avg     0.9470    0.9464    0.9464        56\n",
+  "history": {
+    "train_loss": [
+      0.3145,
+      0.2317,
+      0.1068,
+      0.0419
+    ],
+    "train_acc": [
+      0.84,
+      0.908,
+      0.964,
+      0.984
+    ],
+    "val_loss": [
+      0.1534,
+      0.0461,
+      0.0128,
+      0.0016
+    ],
+    "val_acc": [
+      0.9444,
+      0.9815,
+      1.0,
+      1.0
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+.page { animation: fadeIn 0.3s ease-out; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+.pageHead { margin-bottom: 2rem; }
+.title { font-size: 1.5rem; font-weight: 700; color: var(--gray-900); }
+.subtitle { font-size: 0.9rem; color: var(--gray-500); margin-top: 0.25rem; }
+.statsGrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; margin-bottom: 2rem; }
+.section { background: var(--white); border-radius: var(--radius-lg); border: 1px solid var(--gray-100); box-shadow: var(--shadow); overflow: hidden; }
+.sectionTitle { font-size: 1rem; font-weight: 600; color: var(--gray-800); padding: 1.25rem 1.5rem; border-bottom: 1px solid var(--gray-100); }
+.table { overflow-x: auto; }
+.tableHead { display: grid; grid-template-columns: 1.2fr 0.8fr 1fr 0.7fr 0.6fr 0.7fr 0.8fr; gap: 1rem; padding: 0.875rem 1.5rem; background: var(--gray-50); border-bottom: 1px solid var(--gray-200); font-size: 0.75rem; font-weight: 600; color: var(--gray-500); text-transform: uppercase; letter-spacing: 0.04em; }
+.tableRow { display: grid; grid-template-columns: 1.2fr 0.8fr 1fr 0.7fr 0.6fr 0.7fr 0.8fr; gap: 1rem; padding: 1rem 1.5rem; border-bottom: 1px solid var(--gray-50); align-items: center; font-size: 0.875rem; color: var(--gray-700); transition: background 0.15s; }
+.tableRow:last-child { border-bottom: none; }
+.tableRow:hover { background: var(--gray-50); }
+.batchId { font-family: monospace; font-size: 0.8rem; color: var(--gray-600); }
+.crop { font-weight: 600; color: var(--gray-800); }
+.price { font-weight: 600; color: var(--primary); }
+.skeleton { height: 52px; background: var(--gray-100); margin: 0.5rem 1.5rem; border-radius: var(--radius); animation: pulse 1.5s ease-in-out infinite; }
+@keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.5; } }
+@media (max-width: 1024px) { .statsGrid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 640px) { .statsGrid { grid-template-columns: 1fr; } .tableHead { display: none; } .tableRow { grid-template-columns: 1fr 1fr; } }

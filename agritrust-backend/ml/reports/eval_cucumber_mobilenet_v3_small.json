@@ -1,0 +1,59 @@
+{
+  "crop": "Cucumber",
+  "architecture": "mobilenet_v3_small",
+  "model_version": "1.0.0",
+  "checkpoint": "D:/agritrust_ml_store/models\\cucumber_mobilenet_v3_small_2class.pth",
+  "classes": [
+    "Fresh",
+    "Spoiled"
+  ],
+  "num_classes": 2,
+  "input_size": 224,
+  "train_samples": 308,
+  "val_samples": 66,
+  "test_samples": 66,
+  "training_seconds": 127.25,
+  "epochs_run": 4,
+  "test_accuracy": 0.8939,
+  "macro_precision": 0.9032,
+  "macro_recall": 0.8939,
+  "macro_f1": 0.8933,
+  "weighted_f1": 0.8933,
+  "confusion_matrix": [
+    [
+      32,
+      1
+    ],
+    [
+      6,
+      27
+    ]
+  ],
+  "classification_report": "              precision    recall  f1-score   support\n\n       Fresh     0.8421    0.9697    0.9014        33\n     Spoiled     0.9643    0.8182    0.8852        33\n\n    accuracy                         0.8939        66\n   macro avg     0.9032    0.8939    0.8933        66\nweighted avg     0.9032    0.8939    0.8933        66\n",
+  "history": {
+    "train_loss": [
+      0.41,
+      0.1983,
+      0.1338,
+      0.1134
+    ],
+    "train_acc": [
+      0.8312,
+      0.9253,
+      0.9351,
+      0.9545
+    ],
+    "val_loss": [
+      0.6616,
+      0.3492,
+      0.2524,
+      0.4657
+    ],
+    "val_acc": [
+      0.7424,
+      0.9242,
+      0.9545,
+      0.8788
+    ]
+  }
+}

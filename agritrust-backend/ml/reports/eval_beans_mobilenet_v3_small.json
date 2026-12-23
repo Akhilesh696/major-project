@@ -1,0 +1,59 @@
+{
+  "crop": "Beans",
+  "architecture": "mobilenet_v3_small",
+  "model_version": "1.0.0",
+  "checkpoint": "D:/agritrust_ml_store/models\\beans_mobilenet_v3_small_2class.pth",
+  "classes": [
+    "Fresh",
+    "Spoiled"
+  ],
+  "num_classes": 2,
+  "input_size": 224,
+  "train_samples": 308,
+  "val_samples": 66,
+  "test_samples": 66,
+  "training_seconds": 138.08,
+  "epochs_run": 4,
+  "test_accuracy": 0.9242,
+  "macro_precision": 0.9246,
+  "macro_recall": 0.9242,
+  "macro_f1": 0.9242,
+  "weighted_f1": 0.9242,
+  "confusion_matrix": [
+    [
+      30,
+      3
+    ],
+    [
+      2,
+      31
+    ]
+  ],
+  "classification_report": "              precision    recall  f1-score   support\n\n       Fresh     0.9375    0.9091    0.9231        33\n     Spoiled     0.9118    0.9394    0.9254        33\n\n    accuracy                         0.9242        66\n   macro avg     0.9246    0.9242    0.9242        66\nweighted avg     0.9246    0.9242    0.9242        66\n",
+  "history": {
+    "train_loss": [
+      0.3088,
+      0.1297,
+      0.1524,
+      0.0809
+    ],
+    "train_acc": [
+      0.8604,
+      0.9513,
+      0.9481,
+      0.9675
+    ],
+    "val_loss": [
+      0.5212,
+      0.336,
+      0.1542,
+      0.3645
+    ],
+    "val_acc": [
+      0.8788,
+      0.9242,
+      0.9242,
+      0.9394
+    ]
+  }
+}

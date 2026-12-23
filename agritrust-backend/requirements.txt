@@ -1,0 +1,39 @@
+# ── Core web framework ────────────────────────────────────────────────────────
+fastapi>=0.100.0
+uvicorn[standard]>=0.23.0
+python-multipart>=0.0.9          # multipart/form-data uploads (routers/batches.py, routers/ml.py)
+starlette>=0.27.0                # FastAPI dependency; listed explicitly for clarity
+
+# ── Pydantic + email validation ───────────────────────────────────────────────
+pydantic>=2.0.0                  # schemas.py — all request/response models
+email-validator>=2.0.0           # required by pydantic EmailStr (schemas.py UserRegister, UserLogin)
+
+# ── Image handling ────────────────────────────────────────────────────────────
+pillow>=10.0.0                   # routers/batches.py, routers/ml.py — image open/convert
+
+# ── Authentication ────────────────────────────────────────────────────────────
+python-jose[cryptography]>=3.3.0 # routers/auth.py — JWT encode/decode (jose.jwt)
+bcrypt>=4.0.0                    # routers/auth.py — password hashing/verification
+
+# ── HTTP client ───────────────────────────────────────────────────────────────
+requests>=2.28.0                 # routers/ipfs.py — Pinata IPFS upload via requests.post
+
+# ── Environment / config ──────────────────────────────────────────────────────
+python-dotenv>=1.0.0             # main.py, services/blockchain.py — load_dotenv()
+
+# ── Blockchain ────────────────────────────────────────────────────────────────
+web3>=7.0.0                      # services/blockchain.py — Web3, contract interaction
+
+# ── ML / Computer Vision ─────────────────────────────────────────────────────
+# NOTE: torch and torchvision must be installed separately if CUDA support is
+# needed. The versions below install CPU-only builds on Windows via PyPI.
+# For CUDA builds visit: https://pytorch.org/get-started/locally/
+torch>=2.0.0                     # ml/model.py, routers/ml.py — TomatoClassifierCNN inference
+torchvision>=0.15.0              # ml/train_classifier.py — transforms (Resize, ToTensor, Normalize)
+scikit-learn>=1.3.0              # ml/train_classifier.py, ml/evaluate_baseline.py — metrics, train_test_split
+
+# ── Payment Gateway ───────────────────────────────────────────────────────────
+razorpay>=1.4.2                  # services/payment.py — Razorpay SDK
+
+# ── Kept for transitive compatibility ─────────────────────────────────────────
+python-dateutil>=2.8.2           # transitive dep of python-jose; kept explicit for stability

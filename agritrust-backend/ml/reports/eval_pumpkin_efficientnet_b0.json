@@ -1,0 +1,55 @@
+{
+  "crop": "Pumpkin",
+  "architecture": "efficientnet_b0",
+  "model_version": "1.0.0",
+  "checkpoint": "D:/agritrust_ml_store/models\\pumpkin_efficientnet_b0_2class.pth",
+  "classes": [
+    "Fresh",
+    "Spoiled"
+  ],
+  "num_classes": 2,
+  "input_size": 224,
+  "train_samples": 250,
+  "val_samples": 54,
+  "test_samples": 56,
+  "training_seconds": 308.23,
+  "epochs_run": 3,
+  "test_accuracy": 0.9107,
+  "macro_precision": 0.9112,
+  "macro_recall": 0.9107,
+  "macro_f1": 0.9107,
+  "weighted_f1": 0.9107,
+  "confusion_matrix": [
+    [
+      26,
+      2
+    ],
+    [
+      3,
+      25
+    ]
+  ],
+  "classification_report": "              precision    recall  f1-score   support\n\n       Fresh     0.8966    0.9286    0.9123        28\n     Spoiled     0.9259    0.8929    0.9091        28\n\n    accuracy                         0.9107        56\n   macro avg     0.9112    0.9107    0.9107        56\nweighted avg     0.9112    0.9107    0.9107        56\n",
+  "history": {
+    "train_loss": [
+      0.4452,
+      0.2222,
+      0.1905
+    ],
+    "train_acc": [
+      0.784,
+      0.892,
+      0.944
+    ],
+    "val_loss": [
+      0.361,
+      0.5582,
+      0.522
+    ],
+    "val_acc": [
+      0.8333,
+      0.7778,
+      0.8333
+    ]
+  }
+}

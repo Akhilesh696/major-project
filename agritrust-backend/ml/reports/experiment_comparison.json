@@ -1,0 +1,173 @@
+[
+  {
+    "architecture": "mobilenet_v3_small",
+    "model_version": "2.0.0",
+    "checkpoint": "C:\\Users\\Lenovo\\Downloads\\major 11\\agritrust-backend\\ml\\models\\tomato_mobilenet_v3_small_3class.pth",
+    "training_seconds": 640.2,
+    "epochs_run": 3,
+    "test_accuracy": 0.7984,
+    "macro_precision": 0.764,
+    "macro_recall": 0.7208,
+    "macro_f1": 0.7254,
+    "weighted_f1": 0.7764,
+    "confusion_matrix": [
+      [
+        717,
+        23,
+        3
+      ],
+      [
+        146,
+        112,
+        46
+      ],
+      [
+        8,
+        31,
+        189
+      ]
+    ],
+    "classification_report": "              precision    recall  f1-score   support\n\n       Fresh     0.8232    0.9650    0.8885       743\n    Moderate     0.6747    0.3684    0.4766       304\n     Spoiled     0.7941    0.8289    0.8112       228\n\n    accuracy                         0.7984      1275\n   macro avg     0.7640    0.7208    0.7254      1275\nweighted avg     0.7826    0.7984    0.7764      1275\n",
+    "history": {
+      "train_loss": [
+        0.784541467733432,
+        0.6643514833946126,
+        0.6233860159141423
+      ],
+      "train_acc": [
+        0.6541371735416158,
+        0.7346839150597999,
+        0.7620209909690017
+      ],
+      "val_loss": [
+        0.6861113360451488,
+        0.5863568570555711,
+        0.538575562093316
+      ],
+      "val_acc": [
+        0.7414634146341463,
+        0.7765853658536586,
+        0.8146341463414634
+      ],
+      "val_macro_f1": [
+        0.6606074603102767,
+        0.740465935722281,
+        0.7542867041486562
+      ]
+    }
+  },
+  {
+    "architecture": "efficientnet_b0",
+    "model_version": "2.0.0",
+    "checkpoint": "C:\\Users\\Lenovo\\Downloads\\major 11\\agritrust-backend\\ml\\models\\tomato_efficientnet_b0_3class.pth",
+    "training_seconds": 2069.2,
+    "epochs_run": 3,
+    "test_accuracy": 0.8345,
+    "macro_precision": 0.8051,
+    "macro_recall": 0.7859,
+    "macro_f1": 0.7941,
+    "weighted_f1": 0.8346,
+    "confusion_matrix": [
+      [
+        683,
+        54,
+        6
+      ],
+      [
+        68,
+        212,
+        24
+      ],
+      [
+        5,
+        54,
+        169
+      ]
+    ],
+    "classification_report": "              precision    recall  f1-score   support\n\n       Fresh     0.9034    0.9192    0.9113       743\n    Moderate     0.6625    0.6974    0.6795       304\n     Spoiled     0.8492    0.7412    0.7916       228\n\n    accuracy                         0.8345      1275\n   macro avg     0.8051    0.7859    0.7941      1275\nweighted avg     0.8363    0.8345    0.8346      1275\n",
+    "history": {
+      "train_loss": [
+        0.7897979687678398,
+        0.6710877820925798,
+        0.6327484881613119
+      ],
+      "train_acc": [
+        0.6531608494020015,
+        0.7217476202099097,
+        0.754698559921894
+      ],
+      "val_loss": [
+        0.6058599966328319,
+        0.5325029408350224,
+        0.5178098045616615
+      ],
+      "val_acc": [
+        0.7921951219512195,
+        0.8165853658536585,
+        0.8273170731707317
+      ],
+      "val_macro_f1": [
+        0.7397793470151811,
+        0.7731434284643058,
+        0.80090748302484
+      ]
+    }
+  },
+  {
+    "architecture": "resnet50",
+    "model_version": "2.0.0",
+    "checkpoint": "C:\\Users\\Lenovo\\Downloads\\major 11\\agritrust-backend\\ml\\models\\tomato_resnet50_3class.pth",
+    "training_seconds": 3975.6,
+    "epochs_run": 3,
+    "test_accuracy": 0.84,
+    "macro_precision": 0.798,
+    "macro_recall": 0.8123,
+    "macro_f1": 0.7968,
+    "weighted_f1": 0.8359,
+    "confusion_matrix": [
+      [
+        679,
+        46,
+        18
+      ],
+      [
+        60,
+        179,
+        65
+      ],
+      [
+        5,
+        10,
+        213
+      ]
+    ],
+    "classification_report": "              precision    recall  f1-score   support\n\n       Fresh     0.9126    0.9139    0.9132       743\n    Moderate     0.7617    0.5888    0.6642       304\n     Spoiled     0.7196    0.9342    0.8130       228\n\n    accuracy                         0.8400      1275\n   macro avg     0.7980    0.8123    0.7968      1275\nweighted avg     0.8421    0.8400    0.8359      1275\n",
+    "history": {
+      "train_loss": [
+        0.7213272192375177,
+        0.580893512321502,
+        0.5267816911478115
+      ],
+      "train_acc": [
+        0.6868440322186966,
+        0.7852086892848426,
+        0.8213326824505736
+      ],
+      "val_loss": [
+        0.5981810770965204,
+        0.5339740601400049,
+        0.5097317016996988
+      ],
+      "val_acc": [
+        0.8,
+        0.8253658536585365,
+        0.833170731707317
+      ],
+      "val_macro_f1": [
+        0.7775021515759044,
+        0.7845889221623192,
+        0.7885144124168514
+      ]
+    }
+  }
+]

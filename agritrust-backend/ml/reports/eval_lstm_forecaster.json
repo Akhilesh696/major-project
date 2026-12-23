@@ -1,0 +1,22 @@
+{
+  "status": "ok",
+  "cropName": "Tomato",
+  "state": "Karnataka",
+  "modelName": "PyTorch_LSTM",
+  "seqLen": 7,
+  "epochs": 25,
+  "trainSamples": 126,
+  "testSamples": 32,
+  "mae": 1.088,
+  "rmse": 1.605,
+  "comparison": {
+    "PyTorch_LSTM": {
+      "mae": 1.088,
+      "rmse": 1.605
+    },
+    "PyTorch_GRU": {
+      "mae": 1.539,
+      "rmse": 2.001
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "contractName": "AgriTrustBatchRegistry",
+  "contractAddress": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+  "deploymentTxHash": "0xf032292d9fa386b30668db155c7cc9d8f1198f4f046caa54a7bce0a1b3e0a4b9",
+  "blockNumber": 1,
+  "chainId": 31337,
+  "networkName": "localhost",
+  "deployer": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+  "deployedAt": "2026-12-23T02:06:24.715Z"
+}

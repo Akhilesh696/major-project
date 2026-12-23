@@ -1,0 +1,59 @@
+{
+  "crop": "Sweet Corn",
+  "architecture": "efficientnet_b0",
+  "model_version": "1.0.0",
+  "checkpoint": "D:/agritrust_ml_store/models\\sweet_corn_efficientnet_b0_2class.pth",
+  "classes": [
+    "Fresh",
+    "Spoiled"
+  ],
+  "num_classes": 2,
+  "input_size": 224,
+  "train_samples": 308,
+  "val_samples": 66,
+  "test_samples": 66,
+  "training_seconds": 578.89,
+  "epochs_run": 4,
+  "test_accuracy": 0.9697,
+  "macro_precision": 0.9714,
+  "macro_recall": 0.9697,
+  "macro_f1": 0.9697,
+  "weighted_f1": 0.9697,
+  "confusion_matrix": [
+    [
+      33,
+      0
+    ],
+    [
+      2,
+      31
+    ]
+  ],
+  "classification_report": "              precision    recall  f1-score   support\n\n       Fresh     0.9429    1.0000    0.9706        33\n     Spoiled     1.0000    0.9394    0.9688        33\n\n    accuracy                         0.9697        66\n   macro avg     0.9714    0.9697    0.9697        66\nweighted avg     0.9714    0.9697    0.9697        66\n",
+  "history": {
+    "train_loss": [
+      0.2729,
+      0.0727,
+      0.1088,
+      0.026
+    ],
+    "train_acc": [
+      0.8831,
+      0.974,
+      0.9708,
+      0.9935
+    ],
+    "val_loss": [
+      0.0083,
+      0.0028,
+      0.0462,
+      0.0011
+    ],
+    "val_acc": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  }
+}

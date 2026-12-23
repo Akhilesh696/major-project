@@ -1,0 +1,631 @@
+{
+  "Bitter Gourd": {
+    "crop": "Bitter Gourd",
+    "status": "active",
+    "supported": true,
+    "dataset": "Prepared dataset (bitter_gourd)",
+    "classes": [
+      "Fresh",
+      "Spoiled"
+    ],
+    "default_model": "mobilenet_v3_small",
+    "best_checkpoint": "D:/agritrust_ml_store/models\\bitter_gourd_mobilenet_v3_small_2class.pth",
+    "best_accuracy": 1.0,
+    "best_macro_f1": 1.0,
+    "models": {
+      "mobilenet_v3_small": {
+        "model_name": "BitterGourdQualityClassifier(mobilenet_v3_small)",
+        "model_version": "1.0.0",
+        "checkpoint": "D:/agritrust_ml_store/models\\bitter_gourd_mobilenet_v3_small_2class.pth",
+        "architecture": "mobilenet_v3_small",
+        "num_classes": 2,
+        "input_size": 224,
+        "test_accuracy": 1.0,
+        "macro_f1": 1.0
+      },
+      "efficientnet_b0": {
+        "model_name": "BitterGourdQualityClassifier(efficientnet_b0)",
+        "model_version": "1.0.0",
+        "checkpoint": "D:/agritrust_ml_store/models\\bitter_gourd_efficientnet_b0_2class.pth",
+        "architecture": "efficientnet_b0",
+        "num_classes": 2,
+        "input_size": 224,
+        "test_accuracy": 1.0,
+        "macro_f1": 1.0
+      }
+    },
+    "updated_at": "2026-12-22T18:31:05.899007+00:00"
+  },
+  "Capsicum": {
+    "crop": "Capsicum",
+    "status": "active",
+    "supported": true,
+    "dataset": "Prepared dataset (capsicum)",
+    "classes": [
+      "Fresh",
+      "Spoiled"
+    ],
+    "default_model": "mobilenet_v3_small",
+    "best_checkpoint": "D:/agritrust_ml_store/models\\capsicum_mobilenet_v3_small_2class.pth",
+    "best_accuracy": 1.0,
+    "best_macro_f1": 1.0,
+    "models": {
+      "mobilenet_v3_small": {
+        "model_name": "CapsicumQualityClassifier(mobilenet_v3_small)",
+        "model_version": "1.0.0",
+        "checkpoint": "D:/agritrust_ml_store/models\\capsicum_mobilenet_v3_small_2class.pth",
+        "architecture": "mobilenet_v3_small",
+        "num_classes": 2,
+        "input_size": 224,
+        "test_accuracy": 1.0,
+        "macro_f1": 1.0
+      },
+      "efficientnet_b0": {
+        "model_name": "CapsicumQualityClassifier(efficientnet_b0)",
+        "model_version": "1.0.0",
+        "checkpoint": "D:/agritrust_ml_store/models\\capsicum_efficientnet_b0_2class.pth",
+        "architecture": "efficientnet_b0",
+        "num_classes": 2,
+        "input_size": 224,
+        "test_accuracy": 1.0,
+        "macro_f1": 1.0
+      }
+    },
+    "updated_at": "2026-12-22T18:44:07.955440+00:00"
+  },
+  "Cucumber": {
+    "crop": "Cucumber",
+    "status": "active",
+    "supported": true,
+    "dataset": "Prepared dataset (cucumber)",
+    "classes": [
+      "Fresh",
+      "Spoiled"
+    ],
+    "default_model": "efficientnet_b0",
+    "best_checkpoint": "D:/agritrust_ml_store/models\\cucumber_efficientnet_b0_2class.pth",
+    "best_accuracy": 0.8939,
+    "best_macro_f1": 0.8937,
+    "models": {
+      "mobilenet_v3_small": {
+        "model_name": "CucumberQualityClassifier(mobilenet_v3_small)",
+        "model_version": "1.0.0",
+        "checkpoint": "D:/agritrust_ml_store/models\\cucumber_mobilenet_v3_small_2class.pth",
+        "architecture": "mobilenet_v3_small",
+        "num_classes": 2,
+        "input_size": 224,
+        "test_accuracy": 0.8939,
+        "macro_f1": 0.8933
+      },
+      "efficientnet_b0": {
+        "model_name": "CucumberQualityClassifier(efficientnet_b0)",
+        "model_version": "1.0.0",
+        "checkpoint": "D:/agritrust_ml_store/models\\cucumber_efficientnet_b0_2class.pth",
+        "architecture": "efficientnet_b0",
+        "num_classes": 2,
+        "input_size": 224,
+        "test_accuracy": 0.8939,
+        "macro_f1": 0.8937
+      }
+    },
+    "updated_at": "2026-12-22T18:52:57.011737+00:00"
+  },
+  "Okra": {
+    "crop": "Okra",
+    "status": "active",
+    "supported": true,
+    "dataset": "Prepared dataset (okra)",
+    "classes": [
+      "Fresh",
+      "Spoiled"
+    ],
+    "default_model": "mobilenet_v3_small",
+    "best_checkpoint": "D:/agritrust_ml_store/models\\okra_mobilenet_v3_small_2class.pth",
+    "best_accuracy": 0.9394,
+    "best_macro_f1": 0.9393,
+    "models": {
+      "mobilenet_v3_small": {
+        "model_name": "OkraQualityClassifier(mobilenet_v3_small)",
+        "model_version": "1.0.0",
+        "checkpoint": "D:/agritrust_ml_store/models\\okra_mobilenet_v3_small_2class.pth",
+        "architecture": "mobilenet_v3_small",
+        "num_classes": 2,
+        "input_size": 224,
+        "test_accuracy": 0.9394,
+        "macro_f1": 0.9393
+      },
+      "efficientnet_b0": {
+        "model_name": "OkraQualityClassifier(efficientnet_b0)",
+        "model_version": "1.0.0",
+        "checkpoint": "D:/agritrust_ml_store/models\\okra_efficientnet_b0_2class.pth",
+        "architecture": "efficientnet_b0",
+        "num_classes": 2,
+        "input_size": 224,
+        "test_accuracy": 0.8636,
+        "macro_f1": 0.8628
+      }
+    },
+    "updated_at": "2026-12-22T19:04:05.536105+00:00"
+  },
+  "Beans": {
+    "crop": "Beans",
+    "status": "active",
+    "supported": true,
+    "dataset": "Prepared dataset (beans)",
+    "classes": [
+      "Fresh",
+      "Spoiled"
+    ],
+    "default_model": "efficientnet_b0",
+    "best_checkpoint": "D:/agritrust_ml_store/models\\beans_efficientnet_b0_2class.pth",
+    "best_accuracy": 0.9848,
+    "best_macro_f1": 0.9848,
+    "models": {
+      "mobilenet_v3_small": {
+        "model_name": "BeansQualityClassifier(mobilenet_v3_small)",
+        "model_version": "1.0.0",
+        "checkpoint": "D:/agritrust_ml_store/models\\beans_mobilenet_v3_small_2class.pth",
+        "architecture": "mobilenet_v3_small",
+        "num_classes": 2,
+        "input_size": 224,
+        "test_accuracy": 0.9242,
+        "macro_f1": 0.9242
+      },
+      "efficientnet_b0": {
+        "model_name": "BeansQualityClassifier(efficientnet_b0)",
+        "model_version": "1.0.0",
+        "checkpoint": "D:/agritrust_ml_store/models\\beans_efficientnet_b0_2class.pth",
+        "architecture": "efficientnet_b0",
+        "num_classes": 2,
+        "input_size": 224,
+        "test_accuracy": 0.9848,
+        "macro_f1": 0.9848
+      }
+    },
+    "updated_at": "2026-12-22T19:27:44.208707+00:00"
+  },
+  "Snake Gourd": {
+    "crop": "Snake Gourd",
+    "status": "active",
+    "supported": true,
+    "dataset": "Prepared dataset (snake_gourd)",
+    "classes": [
+      "Fresh",
+      "Spoiled"
+    ],
+    "default_model": "efficientnet_b0",
+    "best_checkpoint": "D:/agritrust_ml_store/models\\snake_gourd_efficientnet_b0_2class.pth",
+    "best_accuracy": 1.0,
+    "best_macro_f1": 1.0,
+    "models": {
+      "mobilenet_v3_small": {
+        "model_name": "SnakeGourdQualityClassifier(mobilenet_v3_small)",
+        "model_version": "1.0.0",
+        "checkpoint": "D:/agritrust_ml_store/models\\snake_gourd_mobilenet_v3_small_2class.pth",
+        "architecture": "mobilenet_v3_small",
+        "num_classes": 2,
+        "input_size": 224,
+        "test_accuracy": 0.9841,
+        "macro_f1": 0.9841
+      },
+      "efficientnet_b0": {
+        "model_name": "SnakeGourdQualityClassifier(efficientnet_b0)",
+        "model_version": "1.0.0",
+        "checkpoint": "D:/agritrust_ml_store/models\\snake_gourd_efficientnet_b0_2class.pth",
+        "architecture": "efficientnet_b0",
+        "num_classes": 2,
+        "input_size": 224,
+        "test_accuracy": 1.0,
+        "macro_f1": 1.0
+      }
+    },
+    "updated_at": "2026-12-22T19:39:30.128205+00:00"
+  },
+  "Sweet Corn": {
+    "crop": "Sweet Corn",
+    "status": "active",
+    "supported": true,
+    "dataset": "Prepared dataset (sweet_corn)",
+    "classes": [
+      "Fresh",
+      "Spoiled"
+    ],
+    "default_model": "mobilenet_v3_small",
+    "best_checkpoint": "D:/agritrust_ml_store/models\\sweet_corn_mobilenet_v3_small_2class.pth",
+    "best_accuracy": 0.9697,
+    "best_macro_f1": 0.9697,
+    "models": {
+      "mobilenet_v3_small": {
+        "model_name": "SweetCornQualityClassifier(mobilenet_v3_small)",
+        "model_version": "1.0.0",
+        "checkpoint": "D:/agritrust_ml_store/models\\sweet_corn_mobilenet_v3_small_2class.pth",
+        "architecture": "mobilenet_v3_small",
+        "num_classes": 2,
+        "input_size": 224,
+        "test_accuracy": 0.9697,
+        "macro_f1": 0.9697
+      },
+      "efficientnet_b0": {
+        "model_name": "SweetCornQualityClassifier(efficientnet_b0)",
+        "model_version": "1.0.0",
+        "checkpoint": "D:/agritrust_ml_store/models\\sweet_corn_efficientnet_b0_2class.pth",
+        "architecture": "efficientnet_b0",
+        "num_classes": 2,
+        "input_size": 224,
+        "test_accuracy": 0.9697,
+        "macro_f1": 0.9697
+      }
+    },
+    "updated_at": "2026-12-22T19:51:29.437835+00:00"
+  },
+  "Raw Banana": {
+    "crop": "Raw Banana",
+    "status": "active",
+    "supported": true,
+    "dataset": "https://huggingface.co/datasets/Densu341/Fresh-rotten-fruit",
+    "classes": [
+      "Fresh",
+      "Spoiled"
+    ],
+    "default_model": "mobilenet_v3_small",
+    "best_checkpoint": "D:/agritrust_ml_store/models\\raw_banana_mobilenet_v3_small_2class.pth",
+    "best_accuracy": 1.0,
+    "best_macro_f1": 1.0,
+    "models": {
+      "mobilenet_v3_small": {
+        "model_name": "RawBananaQualityClassifier(mobilenet_v3_small)",
+        "model_version": "1.0.0",
+        "checkpoint": "D:/agritrust_ml_store/models\\raw_banana_mobilenet_v3_small_2class.pth",
+        "architecture": "mobilenet_v3_small",
+        "num_classes": 2,
+        "input_size": 224,
+        "test_accuracy": 1.0,
+        "macro_f1": 1.0
+      },
+      "efficientnet_b0": {
+        "model_name": "RawBananaQualityClassifier(efficientnet_b0)",
+        "model_version": "1.0.0",
+        "checkpoint": "D:/agritrust_ml_store/models\\raw_banana_efficientnet_b0_2class.pth",
+        "architecture": "efficientnet_b0",
+        "num_classes": 2,
+        "input_size": 224,
+        "test_accuracy": 1.0,
+        "macro_f1": 1.0
+      }
+    },
+    "updated_at": "2026-12-22T20:21:47.652060+00:00"
+  },
+  "Bottle Gourd": {
+    "crop": "Bottle Gourd",
+    "status": "active",
+    "supported": true,
+    "dataset": "https://huggingface.co/datasets/InriaXagriscienceFM/bottle_gourd_cair_bgd_2025_annotated_for_bott_classification",
+    "classes": [
+      "Fresh",
+      "Spoiled"
+    ],
+    "default_model": "mobilenet_v3_small",
+    "best_checkpoint": "D:/agritrust_ml_store/models\\bottle_gourd_mobilenet_v3_small_2class.pth",
+    "best_accuracy": 1.0,
+    "best_macro_f1": 1.0,
+    "models": {
+      "mobilenet_v3_small": {
+        "model_name": "BottleGourdQualityClassifier(mobilenet_v3_small)",
+        "model_version": "1.0.0",
+        "checkpoint": "D:/agritrust_ml_store/models\\bottle_gourd_mobilenet_v3_small_2class.pth",
+        "architecture": "mobilenet_v3_small",
+        "num_classes": 2,
+        "input_size": 224,
+        "test_accuracy": 1.0,
+        "macro_f1": 1.0
+      },
+      "efficientnet_b0": {
+        "model_name": "BottleGourdQualityClassifier(efficientnet_b0)",
+        "model_version": "1.0.0",
+        "checkpoint": "D:/agritrust_ml_store/models\\bottle_gourd_efficientnet_b0_2class.pth",
+        "architecture": "efficientnet_b0",
+        "num_classes": 2,
+        "input_size": 224,
+        "test_accuracy": 1.0,
+        "macro_f1": 1.0
+      }
+    },
+    "updated_at": "2026-12-22T20:52:16.711614+00:00"
+  },
+  "Brinjal": {
+    "crop": "Brinjal",
+    "status": "active",
+    "supported": true,
+    "dataset": "https://huggingface.co/datasets/Project-AgML/BrinjalFruitX_disease_classification",
+    "classes": [
+      "Fresh",
+      "Spoiled"
+    ],
+    "default_model": "efficientnet_b0",
+    "best_checkpoint": "D:/agritrust_ml_store/models\\brinjal_efficientnet_b0_2class.pth",
+    "best_accuracy": 0.875,
+    "best_macro_f1": 0.875,
+    "models": {
+      "mobilenet_v3_small": {
+        "model_name": "BrinjalQualityClassifier(mobilenet_v3_small)",
+        "model_version": "1.0.0",
+        "checkpoint": "D:/agritrust_ml_store/models\\brinjal_mobilenet_v3_small_2class.pth",
+        "architecture": "mobilenet_v3_small",
+        "num_classes": 2,
+        "input_size": 224,
+        "test_accuracy": 0.875,
+        "macro_f1": 0.874
+      },
+      "efficientnet_b0": {
+        "model_name": "BrinjalQualityClassifier(efficientnet_b0)",
+        "model_version": "1.0.0",
+        "checkpoint": "D:/agritrust_ml_store/models\\brinjal_efficientnet_b0_2class.pth",
+        "architecture": "efficientnet_b0",
+        "num_classes": 2,
+        "input_size": 224,
+        "test_accuracy": 0.875,
+        "macro_f1": 0.875
+      }
+    },
+    "updated_at": "2026-12-22T21:02:11.171865+00:00"
+  },
+  "Green Chilli": {
+    "crop": "Green Chilli",
+    "status": "active",
+    "supported": true,
+    "dataset": "https://huggingface.co/datasets/WaruniSHA/chilli-diseases",
+    "classes": [
+      "Fresh",
+      "Spoiled"
+    ],
+    "default_model": "efficientnet_b0",
+    "best_checkpoint": "D:/agritrust_ml_store/models\\green_chilli_efficientnet_b0_2class.pth",
+    "best_accuracy": 0.9821,
+    "best_macro_f1": 0.9821,
+    "models": {
+      "mobilenet_v3_small": {
+        "model_name": "GreenChilliQualityClassifier(mobilenet_v3_small)",
+        "model_version": "1.0.0",
+        "checkpoint": "D:/agritrust_ml_store/models\\green_chilli_mobilenet_v3_small_2class.pth",
+        "architecture": "mobilenet_v3_small",
+        "num_classes": 2,
+        "input_size": 224,
+        "test_accuracy": 0.9464,
+        "macro_f1": 0.9464
+      },
+      "efficientnet_b0": {
+        "model_name": "GreenChilliQualityClassifier(efficientnet_b0)",
+        "model_version": "1.0.0",
+        "checkpoint": "D:/agritrust_ml_store/models\\green_chilli_efficientnet_b0_2class.pth",
+        "architecture": "efficientnet_b0",
+        "num_classes": 2,
+        "input_size": 224,
+        "test_accuracy": 0.9821,
+        "macro_f1": 0.9821
+      }
+    },
+    "updated_at": "2026-12-22T21:12:18.279471+00:00"
+  },
+  "Green Peas": {
+    "crop": "Green Peas",
+    "status": "active",
+    "supported": true,
+    "dataset": "https://huggingface.co/datasets/Project-AgML/pea_seed_viability_classification",
+    "classes": [
+      "Fresh",
+      "Spoiled"
+    ],
+    "default_model": "efficientnet_b0",
+    "best_checkpoint": "D:/agritrust_ml_store/models\\green_peas_efficientnet_b0_2class.pth",
+    "best_accuracy": 0.875,
+    "best_macro_f1": 0.875,
+    "models": {
+      "mobilenet_v3_small": {
+        "model_name": "GreenPeasQualityClassifier(mobilenet_v3_small)",
+        "model_version": "1.0.0",
+        "checkpoint": "D:/agritrust_ml_store/models\\green_peas_mobilenet_v3_small_2class.pth",
+        "architecture": "mobilenet_v3_small",
+        "num_classes": 2,
+        "input_size": 224,
+        "test_accuracy": 0.7321,
+        "macro_f1": 0.7314
+      },
+      "efficientnet_b0": {
+        "model_name": "GreenPeasQualityClassifier(efficientnet_b0)",
+        "model_version": "1.0.0",
+        "checkpoint": "D:/agritrust_ml_store/models\\green_peas_efficientnet_b0_2class.pth",
+        "architecture": "efficientnet_b0",
+        "num_classes": 2,
+        "input_size": 224,
+        "test_accuracy": 0.875,
+        "macro_f1": 0.875
+      }
+    },
+    "updated_at": "2026-12-22T21:22:28.611928+00:00"
+  },
+  "Lettuce": {
+    "crop": "Lettuce",
+    "status": "active",
+    "supported": true,
+    "dataset": "https://huggingface.co/datasets/InriaXagriscienceFM/lettuce_diseases_kaggle_classification",
+    "classes": [
+      "Fresh",
+      "Spoiled"
+    ],
+    "default_model": "efficientnet_b0",
+    "best_checkpoint": "D:/agritrust_ml_store/models\\lettuce_efficientnet_b0_2class.pth",
+    "best_accuracy": 1.0,
+    "best_macro_f1": 1.0,
+    "models": {
+      "mobilenet_v3_small": {
+        "model_name": "LettuceQualityClassifier(mobilenet_v3_small)",
+        "model_version": "1.0.0",
+        "checkpoint": "D:/agritrust_ml_store/models\\lettuce_mobilenet_v3_small_2class.pth",
+        "architecture": "mobilenet_v3_small",
+        "num_classes": 2,
+        "input_size": 224,
+        "test_accuracy": 0.9111,
+        "macro_f1": 0.9
+      },
+      "efficientnet_b0": {
+        "model_name": "LettuceQualityClassifier(efficientnet_b0)",
+        "model_version": "1.0.0",
+        "checkpoint": "D:/agritrust_ml_store/models\\lettuce_efficientnet_b0_2class.pth",
+        "architecture": "efficientnet_b0",
+        "num_classes": 2,
+        "input_size": 224,
+        "test_accuracy": 1.0,
+        "macro_f1": 1.0
+      }
+    },
+    "updated_at": "2026-12-22T21:28:43.131204+00:00"
+  },
+  "Pumpkin": {
+    "crop": "Pumpkin",
+    "status": "active",
+    "supported": true,
+    "dataset": "https://huggingface.co/datasets/InriaXagriscienceFM/pumpkin_squash_pumkindiseases_classification",
+    "classes": [
+      "Fresh",
+      "Spoiled"
+    ],
+    "default_model": "efficientnet_b0",
+    "best_checkpoint": "D:/agritrust_ml_store/models\\pumpkin_efficientnet_b0_2class.pth",
+    "best_accuracy": 0.9107,
+    "best_macro_f1": 0.9107,
+    "models": {
+      "mobilenet_v3_small": {
+        "model_name": "PumpkinQualityClassifier(mobilenet_v3_small)",
+        "model_version": "1.0.0",
+        "checkpoint": "D:/agritrust_ml_store/models\\pumpkin_mobilenet_v3_small_2class.pth",
+        "architecture": "mobilenet_v3_small",
+        "num_classes": 2,
+        "input_size": 224,
+        "test_accuracy": 0.9107,
+        "macro_f1": 0.9105
+      },
+      "efficientnet_b0": {
+        "model_name": "PumpkinQualityClassifier(efficientnet_b0)",
+        "model_version": "1.0.0",
+        "checkpoint": "D:/agritrust_ml_store/models\\pumpkin_efficientnet_b0_2class.pth",
+        "architecture": "efficientnet_b0",
+        "num_classes": 2,
+        "input_size": 224,
+        "test_accuracy": 0.9107,
+        "macro_f1": 0.9107
+      }
+    },
+    "updated_at": "2026-12-22T21:35:49.161551+00:00"
+  },
+  "Radish": {
+    "crop": "Radish",
+    "status": "active",
+    "supported": true,
+    "dataset": "https://huggingface.co/datasets/Project-AgML/radish_leaf_disease_classification",
+    "classes": [
+      "Fresh",
+      "Spoiled"
+    ],
+    "default_model": "mobilenet_v3_small",
+    "best_checkpoint": "D:/agritrust_ml_store/models\\radish_mobilenet_v3_small_2class.pth",
+    "best_accuracy": 1.0,
+    "best_macro_f1": 1.0,
+    "models": {
+      "mobilenet_v3_small": {
+        "model_name": "RadishQualityClassifier(mobilenet_v3_small)",
+        "model_version": "1.0.0",
+        "checkpoint": "D:/agritrust_ml_store/models\\radish_mobilenet_v3_small_2class.pth",
+        "architecture": "mobilenet_v3_small",
+        "num_classes": 2,
+        "input_size": 224,
+        "test_accuracy": 1.0,
+        "macro_f1": 1.0
+      },
+      "efficientnet_b0": {
+        "model_name": "RadishQualityClassifier(efficientnet_b0)",
+        "model_version": "1.0.0",
+        "checkpoint": "D:/agritrust_ml_store/models\\radish_efficientnet_b0_2class.pth",
+        "architecture": "efficientnet_b0",
+        "num_classes": 2,
+        "input_size": 224,
+        "test_accuracy": 1.0,
+        "macro_f1": 1.0
+      }
+    },
+    "updated_at": "2026-12-22T21:45:49.501319+00:00"
+  },
+  "Ridge Gourd": {
+    "crop": "Ridge Gourd",
+    "status": "active",
+    "supported": true,
+    "dataset": "https://huggingface.co/datasets/InriaXagriscienceFM/ridge_gourd_plant_disease_for_classification",
+    "classes": [
+      "Fresh",
+      "Spoiled"
+    ],
+    "default_model": "efficientnet_b0",
+    "best_checkpoint": "D:/agritrust_ml_store/models\\ridge_gourd_efficientnet_b0_2class.pth",
+    "best_accuracy": 1.0,
+    "best_macro_f1": 1.0,
+    "models": {
+      "mobilenet_v3_small": {
+        "model_name": "RidgeGourdQualityClassifier(mobilenet_v3_small)",
+        "model_version": "1.0.0",
+        "checkpoint": "D:/agritrust_ml_store/models\\ridge_gourd_mobilenet_v3_small_2class.pth",
+        "architecture": "mobilenet_v3_small",
+        "num_classes": 2,
+        "input_size": 224,
+        "test_accuracy": 0.9821,
+        "macro_f1": 0.9821
+      },
+      "efficientnet_b0": {
+        "model_name": "RidgeGourdQualityClassifier(efficientnet_b0)",
+        "model_version": "1.0.0",
+        "checkpoint": "D:/agritrust_ml_store/models\\ridge_gourd_efficientnet_b0_2class.pth",
+        "architecture": "efficientnet_b0",
+        "num_classes": 2,
+        "input_size": 224,
+        "test_accuracy": 1.0,
+        "macro_f1": 1.0
+      }
+    },
+    "updated_at": "2026-12-22T21:55:13.358331+00:00"
+  },
+  "Spinach": {
+    "crop": "Spinach",
+    "status": "active",
+    "supported": true,
+    "dataset": "https://huggingface.co/datasets/Project-AgML/IDDMSLD_spinach_leaf_disease_classification",
+    "classes": [
+      "Fresh",
+      "Spoiled"
+    ],
+    "default_model": "efficientnet_b0",
+    "best_checkpoint": "D:/agritrust_ml_store/models\\spinach_efficientnet_b0_2class.pth",
+    "best_accuracy": 0.8214,
+    "best_macro_f1": 0.8177,
+    "models": {
+      "mobilenet_v3_small": {
+        "model_name": "SpinachQualityClassifier(mobilenet_v3_small)",
+        "model_version": "1.0.0",
+        "checkpoint": "D:/agritrust_ml_store/models\\spinach_mobilenet_v3_small_2class.pth",
+        "architecture": "mobilenet_v3_small",
+        "num_classes": 2,
+        "input_size": 224,
+        "test_accuracy": 0.5357,
+        "macro_f1": 0.4313
+      },
+      "efficientnet_b0": {
+        "model_name": "SpinachQualityClassifier(efficientnet_b0)",
+        "model_version": "1.0.0",
+        "checkpoint": "D:/agritrust_ml_store/models\\spinach_efficientnet_b0_2class.pth",
+        "architecture": "efficientnet_b0",
+        "num_classes": 2,
+        "input_size": 224,
+        "test_accuracy": 0.8214,
+        "macro_f1": 0.8177
+      }
+    },
+    "updated_at": "2026-12-22T22:01:25.621752+00:00"
+  }
+}

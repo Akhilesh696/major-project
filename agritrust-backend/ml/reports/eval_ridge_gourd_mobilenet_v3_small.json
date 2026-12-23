@@ -1,0 +1,59 @@
+{
+  "crop": "Ridge Gourd",
+  "architecture": "mobilenet_v3_small",
+  "model_version": "1.0.0",
+  "checkpoint": "D:/agritrust_ml_store/models\\ridge_gourd_mobilenet_v3_small_2class.pth",
+  "classes": [
+    "Fresh",
+    "Spoiled"
+  ],
+  "num_classes": 2,
+  "input_size": 224,
+  "train_samples": 250,
+  "val_samples": 54,
+  "test_samples": 56,
+  "training_seconds": 150.79,
+  "epochs_run": 4,
+  "test_accuracy": 0.9821,
+  "macro_precision": 0.9828,
+  "macro_recall": 0.9821,
+  "macro_f1": 0.9821,
+  "weighted_f1": 0.9821,
+  "confusion_matrix": [
+    [
+      27,
+      1
+    ],
+    [
+      0,
+      28
+    ]
+  ],
+  "classification_report": "              precision    recall  f1-score   support\n\n       Fresh     1.0000    0.9643    0.9818        28\n     Spoiled     0.9655    1.0000    0.9825        28\n\n    accuracy                         0.9821        56\n   macro avg     0.9828    0.9821    0.9821        56\nweighted avg     0.9828    0.9821    0.9821        56\n",
+  "history": {
+    "train_loss": [
+      0.1812,
+      0.0474,
+      0.1539,
+      0.0272
+    ],
+    "train_acc": [
+      0.916,
+      0.984,
+      0.948,
+      0.996
+    ],
+    "val_loss": [
+      0.0759,
+      0.0047,
+      0.0085,
+      0.0036
+    ],
+    "val_acc": [
+      0.963,
+      1.0,
+      1.0,
+      1.0
+    ]
+  }
+}

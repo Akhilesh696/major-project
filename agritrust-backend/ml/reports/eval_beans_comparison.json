@@ -1,0 +1,26 @@
+{
+  "crop": "Beans",
+  "bestModel": "efficientnet_b0",
+  "bestAccuracy": 0.9848,
+  "bestMacroF1": 0.9848,
+  "models": [
+    {
+      "architecture": "mobilenet_v3_small",
+      "test_accuracy": 0.9242,
+      "macro_precision": 0.9246,
+      "macro_recall": 0.9242,
+      "macro_f1": 0.9242,
+      "weighted_f1": 0.9242,
+      "checkpoint": "D:/agritrust_ml_store/models\\beans_mobilenet_v3_small_2class.pth"
+    },
+    {
+      "architecture": "efficientnet_b0",
+      "test_accuracy": 0.9848,
+      "macro_precision": 0.9853,
+      "macro_recall": 0.9848,
+      "macro_f1": 0.9848,
+      "weighted_f1": 0.9848,
+      "checkpoint": "D:/agritrust_ml_store/models\\beans_efficientnet_b0_2class.pth"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+.page { max-width: 700px; animation: fadeIn 0.3s ease-out; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+.title { font-size: 1.5rem; font-weight: 700; color: var(--gray-900); }
+.subtitle { font-size: 0.9rem; color: var(--gray-500); margin-top: 0.25rem; margin-bottom: 1.5rem; }
+.selector { margin-bottom: 1.5rem; max-width: 400px; }
+.card { background: var(--white); border-radius: var(--radius-lg); border: 1px solid var(--gray-100); box-shadow: var(--shadow); padding: 2rem; }

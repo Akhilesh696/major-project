@@ -1,0 +1,59 @@
+{
+  "crop": "Okra",
+  "architecture": "mobilenet_v3_small",
+  "model_version": "1.0.0",
+  "checkpoint": "D:/agritrust_ml_store/models\\okra_mobilenet_v3_small_2class.pth",
+  "classes": [
+    "Fresh",
+    "Spoiled"
+  ],
+  "num_classes": 2,
+  "input_size": 224,
+  "train_samples": 308,
+  "val_samples": 66,
+  "test_samples": 66,
+  "training_seconds": 125.08,
+  "epochs_run": 4,
+  "test_accuracy": 0.9394,
+  "macro_precision": 0.941,
+  "macro_recall": 0.9394,
+  "macro_f1": 0.9393,
+  "weighted_f1": 0.9393,
+  "confusion_matrix": [
+    [
+      32,
+      1
+    ],
+    [
+      3,
+      30
+    ]
+  ],
+  "classification_report": "              precision    recall  f1-score   support\n\n       Fresh     0.9143    0.9697    0.9412        33\n     Spoiled     0.9677    0.9091    0.9375        33\n\n    accuracy                         0.9394        66\n   macro avg     0.9410    0.9394    0.9393        66\nweighted avg     0.9410    0.9394    0.9393        66\n",
+  "history": {
+    "train_loss": [
+      0.5622,
+      0.3007,
+      0.2666,
+      0.3552
+    ],
+    "train_acc": [
+      0.7338,
+      0.8766,
+      0.8961,
+      0.8214
+    ],
+    "val_loss": [
+      1.3173,
+      1.5508,
+      0.7815,
+      0.1314
+    ],
+    "val_acc": [
+      0.6515,
+      0.6364,
+      0.7576,
+      0.9394
+    ]
+  }
+}
